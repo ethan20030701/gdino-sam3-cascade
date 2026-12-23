@@ -1,0 +1,235 @@
+2026-08-16 11:11:58,840 [SAM3-WORKER] INFO SAM3 worker started, waiting for requests...
+/home/asus/venvs/sam3/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-08-16 11:12:06,564 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:18:27,589 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:19:17,342 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:19:44,324 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:19:46,932 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:20:48,261 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:27:58,422 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:28:14,553 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:28:14,737 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:30:19,575 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:58:37,206 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:59:07,473 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 11:59:09,444 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 11:59:54,939 [SAM3-WORKER] ERROR segment failed: [Errno 12] Cannot allocate memory
+Traceback (most recent call last):
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 364, in main_loop
+    result = segment_image(
+             ^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 149, in segment_image
+    _load_model()
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/gdino_system/workers/sam3_worker.py", line 115, in _load_model
+    _MODEL = build_sam3_image_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 647, in build_sam3_image_model
+    _load_checkpoint(model, checkpoint_path)
+  File "/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/sam3/model_builder.py", line 542, in _load_checkpoint
+    ckpt = torch.load(f, map_location="cpu", weights_only=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 1540, in load
+    return _load(
+           ^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2143, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/_weights_only_unpickler.py", line 539, in load
+    self.append(self.persistent_load(pid))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2107, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/home/asus/venvs/sam3/lib/python3.12/site-packages/torch/serialization.py", line 2060, in load_tensor
+    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)
+OSError: [Errno 12] Cannot allocate memory
+2026-08-16 12:08:11,854 [SAM3-WORKER] INFO SAM3 worker started, waiting for requests...
+/home/asus/venvs/sam3/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-08-16 12:08:17,957 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-16 12:08:58,013 [SAM3-WORKER] INFO SAM3 loaded in 40.1 s
+2026-08-20 22:06:44,881 [SAM3-WORKER] INFO SAM3 worker started, waiting for requests...
+/home/asus/venvs/sam3/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-08-20 22:06:50,913 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-20 22:07:44,373 [SAM3-WORKER] INFO SAM3 loaded in 53.5 s
+2026-08-20 22:34:01,627 [SAM3-WORKER] INFO SAM3 worker started, waiting for requests...
+/home/asus/venvs/sam3/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-08-20 22:34:09,562 [SAM3-WORKER] INFO Loading SAM3 from /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/sam3/checkpoints/sam3.pt ...
+2026-08-20 22:35:02,840 [SAM3-WORKER] INFO SAM3 loaded in 53.3 s

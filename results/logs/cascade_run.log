@@ -1,0 +1,162 @@
+[cascade] loading GDINO task ...
+Loads checkpoint by local backend from path: /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/weights/best_coco_bbox_mAP_epoch_13.pth
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of the model checkpoint at bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.seq_relationship.weight', 'cls.predictions.transform.LayerNorm.bias', 'bert.pooler.dense.bias', 'cls.seq_relationship.bias', 'cls.predictions.transform.LayerNorm.weight', 'bert.pooler.dense.weight', 'cls.predictions.transform.dense.weight', 'cls.predictions.transform.dense.bias']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+08/16 12:08:09 - mmengine - WARNING - Failed to search registry with scope "mmdet" in the "function" registry tree. As a workaround, the current "function" registry in "mmengine" is used to build instance. This may cause unexpected failure when running the built modules. Please check whether "mmdet" is a correct scope, or whether the registry is initialized.
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/mmengine/visualization/visualizer.py:196: UserWarning: Failed to add <class 'mmengine.visualization.vis_backend.LocalVisBackend'>, please provide the `save_dir` argument.
+  warnings.warn(f'Failed to add {vis_backend.__class__}, '
+[cascade] starting SAM3 worker subprocess ...
+noun_phrases: ['the large yellow vehicle', 'the green area']
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[1/30] P0003_0002.png  OK  gdIoU=0.000  t=4.05+48.15s  mask@gtIoU=0.0
+noun_phrases: ['the large vehicle', 'the bottom-left corner', 'the image']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[2/30] P0003_0002.png  OK  gdIoU=0.587  t=3.57+1.78s  mask@gtIoU=0.3289
+noun_phrases: ['the small dark-colored vehicle', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[3/30] P0003_0002.png  OK  gdIoU=0.632  t=1.17+1.86s  mask@gtIoU=0.6373
+noun_phrases: ['the small dark-colored vehicle', 'the bottom-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[4/30] P0003_0002.png  OK  gdIoU=0.610  t=0.81+2.32s  mask@gtIoU=0.6436
+noun_phrases: ['the large vehicle', 'the middle-left side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[5/30] P0003_0004.png  OK  gdIoU=0.000  t=0.85+1.99s  mask@gtIoU=0.0
+noun_phrases: ['small vehicle', 'the top', 'the image']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[6/30] P0003_0004.png  OK  gdIoU=0.592  t=0.70+2.11s  mask@gtIoU=0.6528
+noun_phrases: ['another small vehicle', 'bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[7/30] P0003_0004.png  OK  gdIoU=0.602  t=0.87+2.05s  mask@gtIoU=0.6575
+noun_phrases: ['the small vehicle', 'the top', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[8/30] P0007_0001.png  OK  gdIoU=0.731  t=0.64+2.18s  mask@gtIoU=0.7451
+noun_phrases: ['the large vehicle', 'the left edge', 'the road']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[9/30] P0007_0004.png  OK  gdIoU=0.000  t=0.80+1.92s  mask@gtIoU=0.0
+noun_phrases: ['the large vehicle', 'the right side']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[10/30] P0007_0005.png  OK  gdIoU=0.000  t=0.76+2.04s  mask@gtIoU=0.0
+noun_phrases: ['the large vehicle', 'the bottom-right corner']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[11/30] P0007_0005.png  OK  gdIoU=0.745  t=0.91+1.96s  mask@gtIoU=0.8436
+noun_phrases: ['the middle-left bottom side', 'large vehicle', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[12/30] P0007_0005.png  OK  gdIoU=0.000  t=0.65+2.13s  mask@gtIoU=0.0
+noun_phrases: ['the small vehicle', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[13/30] P0007_0005.png  OK  gdIoU=0.738  t=0.81+1.90s  mask@gtIoU=0.722
+noun_phrases: ['the large vehicle', 'the right edge', 'the image frame']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[14/30] P0007_0006.png  OK  gdIoU=0.000  t=0.82+1.91s  mask@gtIoU=0.0
+noun_phrases: ['the large vehicle', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[15/30] P0007_0006.png  OK  gdIoU=0.775  t=0.83+2.92s  mask@gtIoU=0.8532
+noun_phrases: ['the large vehicle', 'the bottom part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[16/30] P0007_0006.png  OK  gdIoU=0.000  t=1.34+2.34s  mask@gtIoU=0.0
+noun_phrases: ['the small vehicle', 'the middle-left side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[17/30] P0007_0006.png  OK  gdIoU=0.726  t=0.76+4.82s  mask@gtIoU=0.7004
+noun_phrases: ['the large vehicle', 'right top', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[18/30] P0007_0009.png  OK  gdIoU=0.000  t=1.04+2.59s  mask@gtIoU=0.0
+noun_phrases: ['the large vehicle', 'the right', 'the top row']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[19/30] P0007_0009.png  OK  gdIoU=0.000  t=1.28+2.38s  mask@gtIoU=0.0
+noun_phrases: ['the vehicle', 'a driveway', 'the bottom-middle', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[20/30] P0019_0000.png  OK  gdIoU=0.849  t=1.16+2.58s  mask@gtIoU=0.8167
+noun_phrases: ['the large vehicle', 'a driveway', 'the left', 'the house']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[21/30] P0019_0001.png  OK  gdIoU=0.780  t=1.01+2.68s  mask@gtIoU=0.8737
+noun_phrases: ['the harbor', 'the top right corner', 'the image', 'the water']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[22/30] P0019_0002.png  OK  gdIoU=0.272  t=0.97+2.76s  mask@gtIoU=0.2917
+noun_phrases: ['the harbor', 'the bottom edge', 'the image', 'the shore', 'the water']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[23/30] P0019_0002.png  OK  gdIoU=0.717  t=1.01+2.74s  mask@gtIoU=0.7896
+noun_phrases: ['the small ship', 'the water surface', 'the top-middle area', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[24/30] P0019_0003.png  OK  gdIoU=0.000  t=0.87+4.72s  mask@gtIoU=0.0
+noun_phrases: ['the top-most harbor', 'the coastline', 'the center', 'the right edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[25/30] P0019_0003.png  OK  gdIoU=0.324  t=1.02+2.71s  mask@gtIoU=0.3439
+noun_phrases: ['the bottom-most harbor', 'the lower part', 'the coastline']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[26/30] P0019_0003.png  OK  gdIoU=0.243  t=1.09+2.57s  mask@gtIoU=0.2719
+noun_phrases: ['the harbor', 'land', 'the top-right corner', 'the image', 'lush vegetation']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[27/30] P0019_0004.png  OK  gdIoU=0.000  t=1.23+2.32s  mask@gtIoU=0.0
+noun_phrases: ['the larger harbor', 'the edge', 'the image', 'the right side', 'the bottom', 'the frame']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[28/30] P0019_0004.png  OK  gdIoU=0.000  t=1.36+2.00s  mask@gtIoU=0.0
+noun_phrases: ['the vehicle', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[29/30] P0019_0005.png  OK  gdIoU=0.871  t=1.24+2.33s  mask@gtIoU=0.8727
+noun_phrases: ['the vehicle', 'the top edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[30/30] P0019_0005.png  OK  gdIoU=0.000  t=1.27+2.37s  mask@gtIoU=0.0
+
+===== CASCADE SUMMARY =====
+{
+  "num_samples": 30,
+  "status_counts": {
+    "OK": 30
+  },
+  "mask_bbox_vs_gt": {
+    "mean_iou": 0.3682,
+    "median_iou": 0.3103,
+    "recall@0.50": 0.4333,
+    "recall@0.75": 0.2
+  },
+  "grounding_iou_vs_gt": {
+    "mean_iou": 0.3598
+  },
+  "mean_total_latency_s": 5.134,
+  "vram_probes_mib": {
+    "1": {
+      "gpu_total_mib": 7715,
+      "gdino_torch_allocated_gb": 0.7,
+      "gdino_torch_reserved_gb": 1.69
+    },
+    "5": {
+      "gpu_total_mib": 7636,
+      "gdino_torch_allocated_gb": 0.7,
+      "gdino_torch_reserved_gb": 1.69
+    },
+    "10": {
+      "gpu_total_mib": 7698,
+      "gdino_torch_allocated_gb": 0.7,
+      "gdino_torch_reserved_gb": 1.69
+    },
+    "20": {
+      "gpu_total_mib": 7670,
+      "gdino_torch_allocated_gb": 0.7,
+      "gdino_torch_reserved_gb": 1.69
+    },
+    "30": {
+      "gpu_total_mib": 7684,
+      "gdino_torch_allocated_gb": 0.7,
+      "gdino_torch_reserved_gb": 1.69
+    }
+  },
+  "gdino_peak_torch_gb": 1.5
+}
+
+per-sample results: /home/asus/bench_segmentation_cascade.json
+masks/visualizations: /home/asus/cascade_masks

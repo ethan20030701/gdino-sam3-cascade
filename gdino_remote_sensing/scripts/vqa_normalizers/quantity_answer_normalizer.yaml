@@ -1,0 +1,18 @@
+quantity_normalizer:
+  eight: 8
+  five: 5
+  four: 4
+  many: multiple
+  multiple: multiple
+  nine: 9
+  'no': 'no'
+  none: 0
+  one: 1
+  seven: 7
+  several: multiple
+  six: 6
+  ten: 10
+  three: 3
+  two: 2
+  'yes': 'yes'
+  zero: 0

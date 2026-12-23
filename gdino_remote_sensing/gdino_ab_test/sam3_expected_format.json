@@ -1,0 +1,24 @@
+{
+  "task": "sam3_stage2_mask_ab",
+  "说明": "这是 their_stage2_results.json 的格式样例。run_stage2.py 会自动生成此格式，无需手写。字段：status=OK|ERROR；mask_score/bbox_xyxy 来自 worker 响应；mask_file 对应 stage2_masks/ 里的文件名。",
+  "environment": {
+    "python_version": "3.12.13",
+    "torch_version": "2.10.0+cu128",
+    "gpu_name": "NVIDIA ..."
+  },
+  "num_samples": 30,
+  "results": [
+    {
+      "idx": 1,
+      "image_id": "P0003_0002.png",
+      "box_cxcywh_norm": [0.888846, 0.854329, 0.066494, 0.090681],
+      "status": "OK",
+      "mask_score": 0.9492,
+      "mask_area_px": 982,
+      "bbox_xyxy": [438.09, 414.14, 472.37, 460.24],
+      "mask_file": "01_P0003_0002.png.mask.png",
+      "detail": null,
+      "error": null
+    }
+  ]
+}

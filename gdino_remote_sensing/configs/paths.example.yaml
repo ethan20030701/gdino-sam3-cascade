@@ -1,0 +1,47 @@
+# Example path configuration — copy to paths.local.yaml and customize.
+# paths.local.yaml is git-ignored.
+#
+# Replace every <...> placeholder with an absolute path on your machine.
+# Package layout reference:
+#   <BASELINE>/gdino_remote_sensing/   (this project)
+#   <BASELINE>/sam3/                   (SAM3 source + checkpoints)
+#   <BASELINE>/mmdetection_gdino_vrsbench/
+#   <BASELINE>/qwen_model/             (Qwen2.5-VL-7B weights)
+#   <BASELINE>/weights/                (GDINO checkpoint, inside project)
+
+# Project root (auto-detected if omitted)
+project_root: <BASELINE>/gdino_remote_sensing
+
+# Grounding DINO environment
+gdino:
+  python: <CONDA>/envs/rs_foundation_gdino_vrsbench/bin/python
+  mmdet_source: <BASELINE>/mmdetection_gdino_vrsbench
+
+# SAM3 environment (external)
+sam3:
+  python: <CONDA>/envs/sam3/bin/python
+  source: <BASELINE>/sam3
+  weights: <BASELINE>/sam3/checkpoints/sam3.pt
+
+# Data paths
+data:
+  images_val: <DATA>/images_val
+  images_train: <DATA>/Images_train
+  annotations: <DATA>
+
+# Qwen-VL environment (for captioning/vqa/mme tasks)
+qwen_vl:
+  python: <CONDA>/envs/satrs-vlm/bin/python
+  model: <BASELINE>/qwen_model
+  worker_script: <BASELINE>/gdino_remote_sensing/gdino_system/workers/qwen_vl_worker.py
+  # lora_adapter: <BASELINE>/gdino_remote_sensing/weights/lora/change_detection
+
+# NLTK
+nltk_data: <NLTK_DATA>
+
+# HuggingFace cache
+hf_home: <HF_HOME>
+
+# LoRA adapters for change detection/captioning tasks
+lora:
+  change_detection: <BASELINE>/gdino_remote_sensing/weights/lora/change_detection

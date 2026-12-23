@@ -1,0 +1,497 @@
+{
+  "evaluation_name": "VRSBench cls_100 query-conditioned detection evaluation (partial GT)",
+  "num_images": 100,
+  "num_categories": 25,
+  "covered_categories": 25,
+  "evaluation_parameters": {
+    "ap_candidates": "full post-NMS candidate set (COCOeval ranks by score)",
+    "inference_score_threshold": 0.0,
+    "inference_nms_iou": 0.5,
+    "prf1_score_threshold": 0.35,
+    "iou_threshold": 0.5,
+    "matching": "one_to_one_greedy_score_desc"
+  },
+  "coco_metrics": {
+    "AP": 0.5135,
+    "AP50": 0.7064,
+    "AP75": 0.5582,
+    "AP_small": 0.1594,
+    "AP_medium": 0.3322,
+    "AP_large": 0.6859,
+    "AR1": 0.5004,
+    "AR10": 0.6354,
+    "AR100": 0.6574
+  },
+  "prf1_micro": {
+    "TP": 58,
+    "FP": 19,
+    "FN": 42,
+    "Precision": 0.7532,
+    "Recall": 0.58,
+    "F1": 0.6554
+  },
+  "prf1_macro": {
+    "Precision": 0.5775,
+    "Recall": 0.58,
+    "F1": 0.5613
+  },
+  "per_class_ap": {
+    "airplane": {
+      "AP": 0.681,
+      "AP50": 1.0,
+      "AP75": 0.7525,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 342
+    },
+    "airport": {
+      "AP": 0.5953,
+      "AP50": 1.0,
+      "AP75": 0.8144,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 361
+    },
+    "baseball diamond": {
+      "AP": 0.6161,
+      "AP50": 0.901,
+      "AP75": 0.901,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 401
+    },
+    "basketball court": {
+      "AP": 0.904,
+      "AP50": 0.9505,
+      "AP75": 0.9505,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 286
+    },
+    "bridge": {
+      "AP": 0.6176,
+      "AP50": 1.0,
+      "AP75": 0.5421,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 480
+    },
+    "chimney": {
+      "AP": 0.9129,
+      "AP50": 1.0,
+      "AP75": 1.0,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 369
+    },
+    "container crane": {
+      "AP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "gt_images": 3,
+      "gt_instances": 3,
+      "pred_boxes": 395
+    },
+    "dam": {
+      "AP": 0.626,
+      "AP50": 0.7937,
+      "AP75": 0.7937,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 241
+    },
+    "expressway service area": {
+      "AP": 0.6642,
+      "AP50": 0.8046,
+      "AP75": 0.8046,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 366
+    },
+    "expressway toll station": {
+      "AP": 0.7109,
+      "AP50": 0.7525,
+      "AP75": 0.7525,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 411
+    },
+    "golffield": {
+      "AP": 0.0002,
+      "AP50": 0.0007,
+      "AP75": 0.0,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 762
+    },
+    "ground track field": {
+      "AP": 0.3219,
+      "AP50": 0.5704,
+      "AP75": 0.0979,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 635
+    },
+    "harbor": {
+      "AP": 0.1144,
+      "AP50": 0.1832,
+      "AP75": 0.1634,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 289
+    },
+    "helicopter": {
+      "AP": 0.2154,
+      "AP50": 0.6388,
+      "AP75": 0.0,
+      "gt_images": 5,
+      "gt_instances": 5,
+      "pred_boxes": 443
+    },
+    "overpass": {
+      "AP": 0.6511,
+      "AP50": 0.7808,
+      "AP75": 0.7525,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 426
+    },
+    "roundabout": {
+      "AP": 0.9,
+      "AP50": 1.0,
+      "AP75": 1.0,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 365
+    },
+    "ship": {
+      "AP": 0.6236,
+      "AP50": 0.7731,
+      "AP75": 0.6906,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 450
+    },
+    "soccer ball field": {
+      "AP": 0.1946,
+      "AP50": 0.6226,
+      "AP75": 0.1328,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 434
+    },
+    "stadium": {
+      "AP": 0.8053,
+      "AP50": 0.9505,
+      "AP75": 0.9505,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 407
+    },
+    "storage tank": {
+      "AP": 0.6195,
+      "AP50": 1.0,
+      "AP75": 0.7525,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 544
+    },
+    "swimming pool": {
+      "AP": 0.0244,
+      "AP50": 0.0533,
+      "AP75": 0.0157,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 425
+    },
+    "tennis court": {
+      "AP": 0.8752,
+      "AP50": 1.0,
+      "AP75": 1.0,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 442
+    },
+    "trainstation": {
+      "AP": 0.2669,
+      "AP50": 0.4869,
+      "AP75": 0.259,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 479
+    },
+    "vehicle": {
+      "AP": 0.182,
+      "AP50": 0.3987,
+      "AP75": 0.2014,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 570
+    },
+    "windmill": {
+      "AP": 0.7153,
+      "AP50": 1.0,
+      "AP75": 0.6287,
+      "gt_images": 4,
+      "gt_instances": 4,
+      "pred_boxes": 484
+    }
+  },
+  "per_class_prf1": {
+    "airplane": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "airport": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 3,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 1,
+      "Precision": 1.0,
+      "Recall": 0.25,
+      "F1": 0.4
+    },
+    "baseball diamond": {
+      "TP": 4,
+      "FP": 1,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 5,
+      "Precision": 0.8,
+      "Recall": 1.0,
+      "F1": 0.8889
+    },
+    "basketball court": {
+      "TP": 4,
+      "FP": 1,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 5,
+      "Precision": 0.8,
+      "Recall": 1.0,
+      "F1": 0.8889
+    },
+    "bridge": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "chimney": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "container crane": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 3,
+      "GT_instances": 3,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "dam": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "expressway service area": {
+      "TP": 3,
+      "FP": 0,
+      "FN": 1,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 3,
+      "Precision": 1.0,
+      "Recall": 0.75,
+      "F1": 0.8571
+    },
+    "expressway toll station": {
+      "TP": 3,
+      "FP": 1,
+      "FN": 1,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 0.75,
+      "Recall": 0.75,
+      "F1": 0.75
+    },
+    "golffield": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "ground track field": {
+      "TP": 2,
+      "FP": 2,
+      "FN": 2,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 0.5,
+      "Recall": 0.5,
+      "F1": 0.5
+    },
+    "harbor": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "helicopter": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 5,
+      "GT_instances": 5,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "overpass": {
+      "TP": 3,
+      "FP": 1,
+      "FN": 1,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 0.75,
+      "Recall": 0.75,
+      "F1": 0.75
+    },
+    "roundabout": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "ship": {
+      "TP": 3,
+      "FP": 2,
+      "FN": 1,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 5,
+      "Precision": 0.6,
+      "Recall": 0.75,
+      "F1": 0.6667
+    },
+    "soccer ball field": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 2,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 3,
+      "Precision": 0.6667,
+      "Recall": 0.5,
+      "F1": 0.5714
+    },
+    "stadium": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "storage tank": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "swimming pool": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "tennis court": {
+      "TP": 4,
+      "FP": 3,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 7,
+      "Precision": 0.5714,
+      "Recall": 1.0,
+      "F1": 0.7273
+    },
+    "trainstation": {
+      "TP": 2,
+      "FP": 1,
+      "FN": 2,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 3,
+      "Precision": 0.6667,
+      "Recall": 0.5,
+      "F1": 0.5714
+    },
+    "vehicle": {
+      "TP": 3,
+      "FP": 6,
+      "FN": 1,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 9,
+      "Precision": 0.3333,
+      "Recall": 0.75,
+      "F1": 0.4615
+    },
+    "windmill": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "GT_instances": 4,
+      "Pred_boxes_at_threshold": 4,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    }
+  },
+  "category_coverage": {
+    "covered": 25,
+    "total": 25,
+    "ratio": 1.0
+  }
+}

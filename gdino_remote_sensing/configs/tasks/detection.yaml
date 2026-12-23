@@ -1,0 +1,45 @@
+# Detection task configuration
+# Open-vocabulary instance detection via frozen GroundingDINO weights
+
+task: detection
+task_status: functional_validation    # not yet mAP-evaluated
+
+# GroundingDINO checkpoint is FROZEN — detection only uses it for inference
+grounding_checkpoint_frozen: true
+grounding_checkpoint_sha256: efd8ea7eed6a08d3d13b52c2755dcc81b65497a967f749cc085cc2b98b819c46
+
+# Inference mode
+inference_mode: full_image            # full_image | tiled
+score_threshold: 0.25                 # Detection-specific (independent of Grounding's 0.35)
+top_k: 100
+
+# Per-class NMS
+apply_class_wise_nms: true
+nms_iou_threshold: 0.5
+
+# Tiled inference (optional, for small-object recall on large images)
+tile:
+  enabled: false
+  size: 512
+  overlap_ratio: 0.2
+  batch_size: 1
+
+# Box output format
+box_format: xyxy_absolute             # pixel coordinates
+
+# Prompt format
+class_prompt_separator: " . "
+
+# Evaluation status
+evaluation:
+  has_ground_truth_boxes: false
+  standard_map_completed: false
+  functional_validation_completed: true
+
+# IMPORTANT:
+# - Detection thresholds are INDEPENDENT of Grounding (pred_score_thr=0.35).
+# - Detection does NOT call pick_final_box — it returns ALL instances.
+# - Detection uses frozen GroundingDINO weights; no fine-tuning.
+# - Small-object recall can be improved via optional tiled inference.
+# - VRSBench has no standard Detection evaluation protocol.
+# - No mAP has been computed; results are functional verification only.

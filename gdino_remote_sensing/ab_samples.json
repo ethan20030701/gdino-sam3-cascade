@@ -1,0 +1,152 @@
+[
+  {
+    "image_id": "P0003_0002.png",
+    "question": "The large yellow vehicle situated closest to the green area.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0002.png",
+    "question": "The large vehicle located at the bottom-left corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0002.png",
+    "question": "The small dark-colored vehicle located at the top-right corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0002.png",
+    "question": "The small dark-colored vehicle positioned at the bottom-right corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0004.png",
+    "question": "The large vehicle is situated towards the middle-left side of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0004.png",
+    "question": "One small vehicle is positioned at the top of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0003_0004.png",
+    "question": "Another small vehicle is at the very bottom of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0001.png",
+    "question": "The small vehicle located towards the top of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0004.png",
+    "question": "The large vehicle is at the left edge of the road.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0005.png",
+    "question": "The large vehicle located on the right side.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0005.png",
+    "question": "The large vehicle located on the bottom-right corner.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0005.png",
+    "question": "The middle-left bottom side large vehicle in the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0005.png",
+    "question": "The small vehicle located near the top-right corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0006.png",
+    "question": "The large vehicle is located at the right edge extending beyond the image frame.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0006.png",
+    "question": "The large vehicle at the top-right corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0006.png",
+    "question": "The large vehicle positioned at the bottom part of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0006.png",
+    "question": "The small vehicle is towards the middle-left side of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0009.png",
+    "question": "The large vehicle located at the far right top of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0007_0009.png",
+    "question": "The large vehicle located second from the right in the top row.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0019_0000.png",
+    "question": "The vehicle is parked on a driveway, located near the bottom-middle of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0019_0001.png",
+    "question": "The large vehicle is parked on a driveway to the left of the house.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0019_0002.png",
+    "question": "The harbor located near the top right corner of the image extending into the water.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0002.png",
+    "question": "The harbor at the bottom edge of the image, projecting from the shore into the water.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0003.png",
+    "question": "The small ship is positioned out of the water surface towards the top-middle area of the image.",
+    "obj_cls": "ship"
+  },
+  {
+    "image_id": "P0019_0003.png",
+    "question": "The top-most harbor is located along the coastline, stretching from the center towards the right edge of the image.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0003.png",
+    "question": "The bottom-most harbor is situated at the lower part of the coastline.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0004.png",
+    "question": "The harbor partially enclosed by land and situated at the top-right corner of the image is surrounded by lush vegetation.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0004.png",
+    "question": "The larger harbor extending to the edge of the image is situated on the right side towards the bottom of the frame.",
+    "obj_cls": "harbor"
+  },
+  {
+    "image_id": "P0019_0005.png",
+    "question": "The vehicle is located near the top-right corner of the image.",
+    "obj_cls": "vehicle"
+  },
+  {
+    "image_id": "P0019_0005.png",
+    "question": "The vehicle positioned nearest to the top edge of the image.",
+    "obj_cls": "vehicle"
+  }
+]

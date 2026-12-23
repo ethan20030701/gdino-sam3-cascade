@@ -1,0 +1,109 @@
+Loads checkpoint by local backend from path: /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/weights/best_coco_bbox_mAP_epoch_13.pth
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of the model checkpoint at bert-base-uncased were not used when initializing BertModel: ['cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.weight', 'bert.pooler.dense.bias', 'cls.predictions.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.seq_relationship.bias', 'bert.pooler.dense.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+08/16 19:35:50 - mmengine - WARNING - Failed to search registry with scope "mmdet" in the "function" registry tree. As a workaround, the current "function" registry in "mmengine" is used to build instance. This may cause unexpected failure when running the built modules. Please check whether "mmdet" is a correct scope, or whether the registry is initialized.
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/mmengine/visualization/visualizer.py:196: UserWarning: Failed to add <class 'mmengine.visualization.vis_backend.LocalVisBackend'>, please provide the `save_dir` argument.
+  warnings.warn(f'Failed to add {vis_backend.__class__}, '
+noun_phrases: ['ship']
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_001 [single_class] n_det=2
+noun_phrases: ['vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_002 [single_class] n_det=1
+noun_phrases: ['airplane']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_003 [single_class] n_det=4
+noun_phrases: ['storage tank']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_004 [single_class] n_det=1
+noun_phrases: ['ship', 'vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_005 [multi_class] n_det=5
+noun_phrases: ['vehicle', 'airplane']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_006 [multi_class] n_det=1
+noun_phrases: ['airplane', 'vehicle', 'storage tank']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_007 [multi_class] n_det=6
+noun_phrases: ['windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_008 [single_class] n_det=0
+noun_phrases: ['nonexistent_class']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_009 [single_class] n_det=0
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_010 [single_class] n_det=2
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_011 [single_class] n_det=0
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_012 [single_class] n_det=1
+noun_phrases: ['vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_013 [single_class] n_det=5
+noun_phrases: ['ship', 'vehicle', 'airplane', 'storage tank', 'windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_014 [multi_class] n_det=5
+noun_phrases: ['vehicle', 'ship', 'airplane', 'storage tank', 'windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_015 [multi_class] n_det=1
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_016 [single_class] n_det=2
+noun_phrases: ['airplane', 'vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_017 [multi_class] n_det=6
+noun_phrases: ['storage tank', 'vehicle', 'windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_018 [multi_class] n_det=5
+noun_phrases: ['unknown_class_xyz']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_019 [single_class] n_det=0
+noun_phrases: ['ship', 'ship', 'ship']
+/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/mmdetection_gdino_vrsbench/mmdet/models/detectors/grounding_dino.py:601: UserWarning: The unexpected output indicates an issue with named entity recognition. You can try setting custom_entities=True and running again to see if it helps.
+  warnings.warn(
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+detval_020 [multi_class] n_det=1
+noun_phrases: ['ship', 'vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['vehicle', 'airplane']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['airplane', 'vehicle', 'storage tank']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['ship', 'vehicle', 'airplane', 'storage tank', 'windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['vehicle']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['airplane']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['storage tank']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['windmill']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['nonexistent_class']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+noun_phrases: ['ship']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[vis] 12 -> /home/asus/det_vis
+{
+ "negatives": 0,
+ "negative_fp_rate": 0.0,
+ "negative_total_boxes": 0,
+ "multi_class_requests": 8,
+ "multi_class_mean_dets": 3.75,
+ "single_class_mean_dets": 1.5,
+ "duplicate_prompt_pairs_consistent": "2 pairs"
+}

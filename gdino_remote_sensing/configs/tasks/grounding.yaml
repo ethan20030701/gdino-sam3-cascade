@@ -1,0 +1,18 @@
+# Grounding task configuration
+# Referring-expression grounding via GroundingDINO
+
+task: grounding    # task type identifier
+subtask: referring_expression
+
+# Inference parameters
+pred_score_thr: 0.35
+top_k: 100
+
+# Box output format
+box_format: xyxy_absolute    # pixel coordinates, matches baseline
+
+# Selection policy — argmax(adjusted_score), matching validated behavior
+selection_policy: existing_pick_final_box
+
+# These values MUST NOT be changed without re-validation of 20-sample
+# and 100-sample test results against the frozen baseline.

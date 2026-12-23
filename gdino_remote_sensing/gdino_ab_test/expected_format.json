@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "efd8ea7eed6a08d3d13b52c2755dcc81b65497a967f749cc085cc2b98b819c46",
+  "environment": "例：CUDA 12.1 / RTX 4090 / mmcv 2.1.0 compiled / torch 2.1",
+  "samples": [
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The large yellow vehicle situated closest to the green area.",
+      "obj_cls": "vehicle",
+      "selected_box": [127.1, 201.9, 171.3, 306.5],
+      "selected_score": 0.543,
+      "status": "success"
+    },
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The large vehicle located at the bottom-left corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": null,
+      "selected_score": 0.0,
+      "status": "no_prediction"
+    }
+  ]
+}

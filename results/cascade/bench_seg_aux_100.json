@@ -1,0 +1,3169 @@
+{
+  "summary": {
+    "set": "segmentation_validation_100 (equal-interval from val_expand 8099; 100 samples / 23 classes)",
+    "status_counts": {
+      "OK": 100,
+      "NO_GROUNDING": 0,
+      "SAM3_NO_MASK": 0,
+      "SAM3_ERROR": 0
+    },
+    "P1_completion_rate": 1.0,
+    "P2_valid_mask_rate": 1.0,
+    "P3_gdino": {
+      "acc@0.5": 0.62,
+      "acc@0.7": 0.49,
+      "mean_iou": 0.5342
+    },
+    "P4_mask_vs_gt": {
+      "mean_iou": 0.5185,
+      "median_iou": 0.6604
+    },
+    "P5_mask_vs_prompt": {
+      "mean_inside_ratio": 0.9902,
+      "mean_bbox_iou": 0.8842
+    },
+    "P6_mismatch_count": 0,
+    "P7_mask_score": {
+      "mean": 0.9409,
+      "median": 0.9492
+    },
+    "P8_fragmentation": {
+      "mean_largest_cc_ratio": 0.9851,
+      "mean_n_components": 4.51
+    },
+    "P9_latency": {
+      "gdino_mean_s": 0.606,
+      "sam3_mean_s": 2.693
+    },
+    "vram_probes_mib": {
+      "1": {
+        "gpu_mib": 7703,
+        "gdino_alloc_gb": 0.7
+      },
+      "25": {
+        "gpu_mib": 7745,
+        "gdino_alloc_gb": 0.7
+      },
+      "50": {
+        "gpu_mib": 7746,
+        "gdino_alloc_gb": 0.7
+      },
+      "75": {
+        "gpu_mib": 7746,
+        "gdino_alloc_gb": 0.7
+      },
+      "100": {
+        "gpu_mib": 7813,
+        "gdino_alloc_gb": 0.7
+      }
+    },
+    "teammate_ref": {
+      "gdino_acc@0.5": 0.62,
+      "gdino_mean_box_iou": 0.534,
+      "completion_rate": 1.0,
+      "overlap_metric": "N/A (definition differs; see P5)"
+    }
+  },
+  "samples": [
+    {
+      "idx": 1,
+      "id": "val_expand_004648",
+      "image_id": "P1508_0031.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located near the bottom-left corner of the image.",
+      "gdino_box": [
+        0.02,
+        444.53,
+        37.23,
+        474.94
+      ],
+      "gdino_iou_vs_gt": 0.0844,
+      "t_gdino_s": 4.047,
+      "t_sam3_s": 29.937,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 858,
+      "mask_bbox": [
+        0.0,
+        444.0,
+        38.0,
+        472.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0752,
+      "mask_bbox_vs_prompt_iou": 0.8711,
+      "mask_inside_prompt_ratio": 0.9685,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 2,
+      "id": "val_expand_008525",
+      "image_id": "P8287_0104.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located in the top-right corner of the image.",
+      "gdino_box": [
+        478.14,
+        70.13,
+        512.0,
+        131.23
+      ],
+      "gdino_iou_vs_gt": 0.8476,
+      "t_gdino_s": 2.369,
+      "t_sam3_s": 1.792,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 861,
+      "mask_bbox": [
+        479.0,
+        70.0,
+        508.0,
+        130.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7442,
+      "mask_bbox_vs_prompt_iou": 0.8378,
+      "mask_inside_prompt_ratio": 0.9954,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9988,
+      "n_components": 2
+    },
+    {
+      "idx": 3,
+      "id": "val_expand_006335",
+      "image_id": "P2450_0007.png",
+      "obj_cls": "vehicle",
+      "instruction": "A second large vehicle is identified towards the center of the image.",
+      "gdino_box": [
+        316.36,
+        181.24,
+        334.08,
+        194.09
+      ],
+      "gdino_iou_vs_gt": 0.2049,
+      "t_gdino_s": 0.897,
+      "t_sam3_s": 1.955,
+      "status": "OK",
+      "sam3_score": 0.9219,
+      "mask_area_px": 163,
+      "mask_bbox": [
+        316.0,
+        181.0,
+        334.0,
+        195.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.2081,
+      "mask_bbox_vs_prompt_iou": 0.8959,
+      "mask_inside_prompt_ratio": 0.9816,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 4,
+      "id": "val_expand_003636",
+      "image_id": "P1380_0020.png",
+      "obj_cls": "roundabout",
+      "instruction": "The small roundabout situated in the bottom-right section of the image.",
+      "gdino_box": [
+        334.82,
+        338.74,
+        352.71,
+        354.4
+      ],
+      "gdino_iou_vs_gt": 0.3744,
+      "t_gdino_s": 0.816,
+      "t_sam3_s": 1.81,
+      "status": "OK",
+      "sam3_score": 0.8867,
+      "mask_area_px": 206,
+      "mask_bbox": [
+        336.0,
+        340.0,
+        353.0,
+        354.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.4406,
+      "mask_bbox_vs_prompt_iou": 0.8233,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 5,
+      "id": "val_expand_004478",
+      "image_id": "P1471_0073.png",
+      "obj_cls": "vehicle",
+      "instruction": "The largest small vehicle in the bottom-right corner of the image.",
+      "gdino_box": [
+        481.71,
+        365.59,
+        512.0,
+        411.57
+      ],
+      "gdino_iou_vs_gt": 0.8855,
+      "t_gdino_s": 0.537,
+      "t_sam3_s": 2.41,
+      "status": "OK",
+      "sam3_score": 0.957,
+      "mask_area_px": 1049,
+      "mask_bbox": [
+        483.0,
+        365.0,
+        510.0,
+        411.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7896,
+      "mask_bbox_vs_prompt_iou": 0.8704,
+      "mask_inside_prompt_ratio": 0.9971,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 6,
+      "id": "val_expand_013551",
+      "image_id": "09677_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The left-most large vehicle is located on the road in the bottom-middle part of the image.",
+      "gdino_box": [
+        467.57,
+        337.29,
+        510.2,
+        369.24
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.797,
+      "t_sam3_s": 1.868,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 700,
+      "mask_bbox": [
+        469.0,
+        339.0,
+        508.0,
+        370.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8473,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 7,
+      "id": "val_expand_010453",
+      "image_id": "07231_0000.png",
+      "obj_cls": "overpass",
+      "instruction": "The overpass extends diagonally from the center towards the bottom-right corner of the image.",
+      "gdino_box": [
+        317.64,
+        292.3,
+        399.53,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.7764,
+      "t_gdino_s": 0.621,
+      "t_sam3_s": 2.15,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 14971,
+      "mask_bbox": [
+        320.0,
+        302.0,
+        399.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7159,
+      "mask_bbox_vs_prompt_iou": 0.922,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9992,
+      "n_components": 4
+    },
+    {
+      "idx": 8,
+      "id": "val_expand_001476",
+      "image_id": "P0801_0024.png",
+      "obj_cls": "vehicle",
+      "instruction": "The top-most white car located at the very top of the image.",
+      "gdino_box": [
+        305.27,
+        76.46,
+        350.54,
+        101.62
+      ],
+      "gdino_iou_vs_gt": 0.7293,
+      "t_gdino_s": 0.601,
+      "t_sam3_s": 2.364,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 845,
+      "mask_bbox": [
+        307.0,
+        77.0,
+        350.0,
+        102.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.705,
+      "mask_bbox_vs_prompt_iou": 0.9162,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 9,
+      "id": "val_expand_008545",
+      "image_id": "P8287_0124.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located in the top right section, below two other vehicles.",
+      "gdino_box": [
+        467.83,
+        172.5,
+        503.46,
+        216.54
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.482,
+      "t_sam3_s": 2.534,
+      "status": "OK",
+      "sam3_score": 0.9219,
+      "mask_area_px": 665,
+      "mask_bbox": [
+        463.0,
+        173.0,
+        498.0,
+        216.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.7302,
+      "mask_inside_prompt_ratio": 0.9684,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9684,
+      "n_components": 2
+    },
+    {
+      "idx": 10,
+      "id": "val_expand_003640",
+      "image_id": "P1380_0029.png",
+      "obj_cls": "swimming-pool",
+      "instruction": "The swimming pool located in the top-left corner of the image.",
+      "gdino_box": [
+        108.91,
+        27.41,
+        182.91,
+        117.62
+      ],
+      "gdino_iou_vs_gt": 0.2572,
+      "t_gdino_s": 0.663,
+      "t_sam3_s": 2.202,
+      "status": "OK",
+      "sam3_score": 0.8945,
+      "mask_area_px": 3497,
+      "mask_bbox": [
+        108.0,
+        29.0,
+        179.0,
+        114.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.2789,
+      "mask_bbox_vs_prompt_iou": 0.8823,
+      "mask_inside_prompt_ratio": 0.9986,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9983,
+      "n_components": 2
+    },
+    {
+      "idx": 11,
+      "id": "val_expand_006008",
+      "image_id": "P2271_0033.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle found near the bottom-right corner of the image.",
+      "gdino_box": [
+        499.76,
+        466.18,
+        512.0,
+        479.47
+      ],
+      "gdino_iou_vs_gt": 0.3115,
+      "t_gdino_s": 0.465,
+      "t_sam3_s": 2.528,
+      "status": "OK",
+      "sam3_score": 0.6641,
+      "mask_area_px": 56,
+      "mask_bbox": [
+        500.0,
+        466.0,
+        506.0,
+        478.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5295,
+      "mask_bbox_vs_prompt_iou": 0.433,
+      "mask_inside_prompt_ratio": 0.9643,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 12,
+      "id": "val_expand_005934",
+      "image_id": "P2230_0003.png",
+      "obj_cls": "airplane",
+      "instruction": "The plane located towards the middle-left part of the image.",
+      "gdino_box": [
+        52.17,
+        190.05,
+        127.31,
+        274.96
+      ],
+      "gdino_iou_vs_gt": 0.9014,
+      "t_gdino_s": 0.445,
+      "t_sam3_s": 2.408,
+      "status": "OK",
+      "sam3_score": 0.9492,
+      "mask_area_px": 1581,
+      "mask_bbox": [
+        60.0,
+        191.0,
+        130.0,
+        273.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.77,
+      "mask_bbox_vs_prompt_iou": 0.8362,
+      "mask_inside_prompt_ratio": 0.9968,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 13,
+      "id": "val_expand_001989",
+      "image_id": "P0964_0019.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle located at the bottom of the image.",
+      "gdino_box": [
+        161.35,
+        443.93,
+        183.7,
+        481.34
+      ],
+      "gdino_iou_vs_gt": 0.7087,
+      "t_gdino_s": 0.479,
+      "t_sam3_s": 2.322,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 558,
+      "mask_bbox": [
+        161.0,
+        444.0,
+        182.0,
+        482.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6765,
+      "mask_bbox_vs_prompt_iou": 0.8939,
+      "mask_inside_prompt_ratio": 0.9946,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 14,
+      "id": "val_expand_010480",
+      "image_id": "07251_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The vehicle is located in the middle-right area of the image on a concrete surface.",
+      "gdino_box": [
+        379.92,
+        227.49,
+        427.94,
+        314.01
+      ],
+      "gdino_iou_vs_gt": 0.7571,
+      "t_gdino_s": 0.771,
+      "t_sam3_s": 1.827,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 3162,
+      "mask_bbox": [
+        382.0,
+        229.0,
+        428.0,
+        315.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7952,
+      "mask_bbox_vs_prompt_iou": 0.9288,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 15,
+      "id": "val_expand_013649",
+      "image_id": "09740_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The vehicle positioned in the center of the image, towards the bottom, is distinguishable as the southernmost car in the central area.",
+      "gdino_box": [
+        306.43,
+        166.05,
+        324.65,
+        188.01
+      ],
+      "gdino_iou_vs_gt": 0.6935,
+      "t_gdino_s": 0.489,
+      "t_sam3_s": 2.418,
+      "status": "OK",
+      "sam3_score": 0.9102,
+      "mask_area_px": 222,
+      "mask_bbox": [
+        307.0,
+        167.0,
+        325.0,
+        189.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7643,
+      "mask_bbox_vs_prompt_iou": 0.8725,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 16,
+      "id": "val_expand_013728",
+      "image_id": "09809_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located at the bottom right corner adjacent to a building.",
+      "gdino_box": [
+        369.91,
+        476.25,
+        396.78,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.7634,
+      "t_gdino_s": 0.629,
+      "t_sam3_s": 2.378,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 859,
+      "mask_bbox": [
+        370.0,
+        476.0,
+        397.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7602,
+      "mask_bbox_vs_prompt_iou": 0.9817,
+      "mask_inside_prompt_ratio": 0.9872,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 17,
+      "id": "val_expand_005832",
+      "image_id": "P2166_0002.png",
+      "obj_cls": "soccer-ball-field",
+      "instruction": "The small soccer-ball field can be found at the bottom section of the image with clear linings and goalposts.",
+      "gdino_box": [
+        0.0,
+        187.16,
+        504.51,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.5307,
+      "t_gdino_s": 0.521,
+      "t_sam3_s": 2.408,
+      "status": "OK",
+      "sam3_score": 0.9258,
+      "mask_area_px": 23541,
+      "mask_bbox": [
+        0.0,
+        194.0,
+        463.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.584,
+      "mask_bbox_vs_prompt_iou": 0.8984,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 18,
+      "id": "val_expand_012784",
+      "image_id": "09073_0000.png",
+      "obj_cls": "expressway-toll-station",
+      "instruction": "The expressway toll station with a canopy cover is situated at the bottom of the image.",
+      "gdino_box": [
+        337.85,
+        280.88,
+        412.96,
+        380.47
+      ],
+      "gdino_iou_vs_gt": 0.006,
+      "t_gdino_s": 0.888,
+      "t_sam3_s": 2.33,
+      "status": "OK",
+      "sam3_score": 0.918,
+      "mask_area_px": 4835,
+      "mask_bbox": [
+        337.0,
+        273.0,
+        414.0,
+        380.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0041,
+      "mask_bbox_vs_prompt_iou": 0.8998,
+      "mask_inside_prompt_ratio": 0.9715,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 19,
+      "id": "val_expand_006708",
+      "image_id": "P2625_0011.png",
+      "obj_cls": "vehicle",
+      "instruction": "The unique small vehicle is situated in the bottom-middle part of the image.",
+      "gdino_box": [
+        208.82,
+        337.59,
+        250.25,
+        372.02
+      ],
+      "gdino_iou_vs_gt": 0.8485,
+      "t_gdino_s": 0.47,
+      "t_sam3_s": 2.577,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 835,
+      "mask_bbox": [
+        211.0,
+        338.0,
+        250.0,
+        372.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8029,
+      "mask_bbox_vs_prompt_iou": 0.9296,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 20,
+      "id": "val_expand_008277",
+      "image_id": "P6687_0046.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle towards the top of the image.",
+      "gdino_box": [
+        152.96,
+        126.27,
+        226.86,
+        200.44
+      ],
+      "gdino_iou_vs_gt": 0.8807,
+      "t_gdino_s": 0.412,
+      "t_sam3_s": 2.44,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 3872,
+      "mask_bbox": [
+        155.0,
+        125.0,
+        224.0,
+        201.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.893,
+      "mask_bbox_vs_prompt_iou": 0.9126,
+      "mask_inside_prompt_ratio": 0.9907,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 21,
+      "id": "val_expand_007896",
+      "image_id": "P5070_0103.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located on the top left of the image.",
+      "gdino_box": [
+        133.84,
+        5.73,
+        198.71,
+        72.15
+      ],
+      "gdino_iou_vs_gt": 0.0377,
+      "t_gdino_s": 0.495,
+      "t_sam3_s": 2.254,
+      "status": "OK",
+      "sam3_score": 0.918,
+      "mask_area_px": 2223,
+      "mask_bbox": [
+        135.0,
+        12.0,
+        195.0,
+        72.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0295,
+      "mask_bbox_vs_prompt_iou": 0.8355,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 22,
+      "id": "val_expand_013421",
+      "image_id": "09569_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The vehicle found in the top-right part of the image.",
+      "gdino_box": [
+        112.99,
+        171.39,
+        157.59,
+        205.51
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.799,
+      "t_sam3_s": 1.788,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 981,
+      "mask_bbox": [
+        114.0,
+        171.0,
+        157.0,
+        206.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9408,
+      "mask_inside_prompt_ratio": 0.9908,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 23,
+      "id": "val_expand_002122",
+      "image_id": "P0990_0004.png",
+      "obj_cls": "vehicle",
+      "instruction": "The right-most small vehicle near the middle-right edge of the image.",
+      "gdino_box": [
+        306.77,
+        291.3,
+        327.93,
+        315.17
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.539,
+      "t_sam3_s": 2.289,
+      "status": "OK",
+      "sam3_score": 0.9375,
+      "mask_area_px": 310,
+      "mask_bbox": [
+        306.0,
+        290.0,
+        327.0,
+        316.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8501,
+      "mask_inside_prompt_ratio": 0.9452,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 24,
+      "id": "val_expand_015054",
+      "image_id": "10851_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "In the bottom-left corner of the image, a small vehicle is discernible near the edge of the frame, adjacent to what seems like a parking area or a driveway.",
+      "gdino_box": [
+        122.93,
+        483.6,
+        138.85,
+        507.93
+      ],
+      "gdino_iou_vs_gt": 0.5377,
+      "t_gdino_s": 0.593,
+      "t_sam3_s": 2.112,
+      "status": "OK",
+      "sam3_score": 0.9336,
+      "mask_area_px": 247,
+      "mask_bbox": [
+        124.0,
+        484.0,
+        139.0,
+        510.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.4523,
+      "mask_bbox_vs_prompt_iou": 0.8417,
+      "mask_inside_prompt_ratio": 0.9676,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 25,
+      "id": "val_expand_002375",
+      "image_id": "P1023_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle located on the left side of a driveway.",
+      "gdino_box": [
+        82.97,
+        125.72,
+        95.7,
+        146.67
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.511,
+      "t_sam3_s": 2.421,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 196,
+      "mask_bbox": [
+        84.0,
+        126.0,
+        95.0,
+        147.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8412,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 26,
+      "id": "val_expand_005406",
+      "image_id": "P1854_0086.png",
+      "obj_cls": "vehicle",
+      "instruction": "In the center of the image is a small vehicle that can be identified as the bottom-most among the visible ground support vehicles.",
+      "gdino_box": [
+        258.72,
+        298.44,
+        283.07,
+        311.19
+      ],
+      "gdino_iou_vs_gt": 0.4269,
+      "t_gdino_s": 0.788,
+      "t_sam3_s": 1.964,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 233,
+      "mask_bbox": [
+        259.0,
+        300.0,
+        282.0,
+        311.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.3736,
+      "mask_bbox_vs_prompt_iou": 0.8153,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 27,
+      "id": "val_expand_000281",
+      "image_id": "P0161_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The small vehicle is located on the lower section of the highway, almost at the center of the image.",
+      "gdino_box": [
+        178.85,
+        460.51,
+        190.44,
+        474.06
+      ],
+      "gdino_iou_vs_gt": 0.3336,
+      "t_gdino_s": 0.612,
+      "t_sam3_s": 2.311,
+      "status": "OK",
+      "sam3_score": 0.918,
+      "mask_area_px": 129,
+      "mask_bbox": [
+        179.0,
+        459.0,
+        191.0,
+        475.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.2731,
+      "mask_bbox_vs_prompt_iou": 0.7991,
+      "mask_inside_prompt_ratio": 0.9225,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 28,
+      "id": "val_expand_010784",
+      "image_id": "07484_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The vehicle on the rightmost lane of the highway, near the bottom of the image.",
+      "gdino_box": [
+        430.8,
+        314.12,
+        460.69,
+        345.84
+      ],
+      "gdino_iou_vs_gt": 0.6589,
+      "t_gdino_s": 0.614,
+      "t_sam3_s": 2.343,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 443,
+      "mask_bbox": [
+        433.0,
+        316.0,
+        460.0,
+        346.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6562,
+      "mask_bbox_vs_prompt_iou": 0.8459,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9819,
+      "n_components": 2
+    },
+    {
+      "idx": 29,
+      "id": "val_expand_008659",
+      "image_id": "P8656_0080.png",
+      "obj_cls": "vehicle",
+      "instruction": "The white small vehicle located in the center of the image is the bottom-most among the vehicles on the road.",
+      "gdino_box": [
+        279.8,
+        209.05,
+        325.33,
+        268.42
+      ],
+      "gdino_iou_vs_gt": 0.8249,
+      "t_gdino_s": 0.484,
+      "t_sam3_s": 2.591,
+      "status": "OK",
+      "sam3_score": 0.9688,
+      "mask_area_px": 1245,
+      "mask_bbox": [
+        282.0,
+        211.0,
+        323.0,
+        269.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8235,
+      "mask_bbox_vs_prompt_iou": 0.8634,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 30,
+      "id": "val_expand_002021",
+      "image_id": "P0970_0007.png",
+      "obj_cls": "harbor",
+      "instruction": "The harbor located at the top right side of the image.",
+      "gdino_box": [
+        398.18,
+        245.77,
+        506.87,
+        505.08
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.502,
+      "t_sam3_s": 2.355,
+      "status": "OK",
+      "sam3_score": 0.8984,
+      "mask_area_px": 8399,
+      "mask_bbox": [
+        429.0,
+        260.0,
+        512.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.6358,
+      "mask_inside_prompt_ratio": 0.9473,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.5509,
+      "n_components": 16
+    },
+    {
+      "idx": 31,
+      "id": "val_expand_001898",
+      "image_id": "P0953_0016.png",
+      "obj_cls": "harbor",
+      "instruction": "The harbor located in the center of the image.",
+      "gdino_box": [
+        136.07,
+        64.46,
+        336.2,
+        510.43
+      ],
+      "gdino_iou_vs_gt": 0.9036,
+      "t_gdino_s": 0.452,
+      "t_sam3_s": 2.037,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 4253,
+      "mask_bbox": [
+        153.0,
+        62.0,
+        343.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8181,
+      "mask_bbox_vs_prompt_iou": 0.878,
+      "mask_inside_prompt_ratio": 0.9831,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 32,
+      "id": "val_expand_005094",
+      "image_id": "P1749_0016.png",
+      "obj_cls": "harbor",
+      "instruction": "The harbor located in the middle of the image.",
+      "gdino_box": [
+        224.85,
+        348.04,
+        302.99,
+        433.08
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.449,
+      "t_sam3_s": 2.059,
+      "status": "OK",
+      "sam3_score": 0.9141,
+      "mask_area_px": 4662,
+      "mask_bbox": [
+        220.0,
+        339.0,
+        302.0,
+        430.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8123,
+      "mask_inside_prompt_ratio": 0.9123,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 33,
+      "id": "val_expand_008946",
+      "image_id": "06011_0000.png",
+      "obj_cls": "harbor",
+      "instruction": "The bottommost harbor is the largest among the three harbors present.",
+      "gdino_box": [
+        107.37,
+        377.47,
+        431.22,
+        504.74
+      ],
+      "gdino_iou_vs_gt": 0.1327,
+      "t_gdino_s": 0.528,
+      "t_sam3_s": 2.023,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 5847,
+      "mask_bbox": [
+        80.0,
+        378.0,
+        425.0,
+        508.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.1557,
+      "mask_bbox_vs_prompt_iou": 0.8788,
+      "mask_inside_prompt_ratio": 0.9342,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.5601,
+      "n_components": 2
+    },
+    {
+      "idx": 34,
+      "id": "val_expand_002368",
+      "image_id": "P1022_0009.png",
+      "obj_cls": "harbor",
+      "instruction": "The harbor on the right side of the image.",
+      "gdino_box": [
+        85.38,
+        251.01,
+        160.59,
+        509.47
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.429,
+      "t_sam3_s": 1.87,
+      "status": "OK",
+      "sam3_score": 0.9297,
+      "mask_area_px": 2382,
+      "mask_bbox": [
+        88.0,
+        253.0,
+        154.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8634,
+      "mask_inside_prompt_ratio": 0.984,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 35,
+      "id": "val_expand_006809",
+      "image_id": "P2645_0031.png",
+      "obj_cls": "storage-tank",
+      "instruction": "The large storage tank at the top right of the image.",
+      "gdino_box": [
+        402.89,
+        155.25,
+        512.0,
+        264.89
+      ],
+      "gdino_iou_vs_gt": 0.8973,
+      "t_gdino_s": 0.564,
+      "t_sam3_s": 1.689,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 9033,
+      "mask_bbox": [
+        405.0,
+        158.0,
+        512.0,
+        265.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9303,
+      "mask_bbox_vs_prompt_iou": 0.9551,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 36,
+      "id": "val_expand_002531",
+      "image_id": "P1065_0033.png",
+      "obj_cls": "harbor",
+      "instruction": "The harbor at the end of the shorter pier situated on the right side in the image.",
+      "gdino_box": [
+        163.2,
+        1.93,
+        263.98,
+        278.77
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.451,
+      "t_sam3_s": 2.004,
+      "status": "OK",
+      "sam3_score": 0.9766,
+      "mask_area_px": 4354,
+      "mask_bbox": [
+        167.0,
+        0.0,
+        264.0,
+        280.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9516,
+      "mask_inside_prompt_ratio": 0.9899,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 37,
+      "id": "val_expand_014205",
+      "image_id": "10191_0000.png",
+      "obj_cls": "ship",
+      "instruction": "The ship in the image is gray-colored and docked perpendicularly to the pier.",
+      "gdino_box": [
+        152.21,
+        33.11,
+        350.38,
+        511.95
+      ],
+      "gdino_iou_vs_gt": 0.7193,
+      "t_gdino_s": 0.568,
+      "t_sam3_s": 1.523,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 42929,
+      "mask_bbox": [
+        159.0,
+        40.0,
+        355.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7267,
+      "mask_bbox_vs_prompt_iou": 0.9304,
+      "mask_inside_prompt_ratio": 0.9996,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9994,
+      "n_components": 5
+    },
+    {
+      "idx": 38,
+      "id": "val_expand_007487",
+      "image_id": "P2794_0052.png",
+      "obj_cls": "ship",
+      "instruction": "The ship is located at the top-right corner of the image.",
+      "gdino_box": [
+        468.18,
+        118.91,
+        496.95,
+        168.31
+      ],
+      "gdino_iou_vs_gt": 0.8207,
+      "t_gdino_s": 0.494,
+      "t_sam3_s": 1.855,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 906,
+      "mask_bbox": [
+        469.0,
+        119.0,
+        496.0,
+        169.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7786,
+      "mask_bbox_vs_prompt_iou": 0.9247,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 39,
+      "id": "val_expand_006855",
+      "image_id": "P2678_0019.png",
+      "obj_cls": "ship",
+      "instruction": "The larger ship positioned on the right side of the image.",
+      "gdino_box": [
+        383.66,
+        243.41,
+        511.97,
+        403.63
+      ],
+      "gdino_iou_vs_gt": 0.9559,
+      "t_gdino_s": 0.55,
+      "t_sam3_s": 1.764,
+      "status": "OK",
+      "sam3_score": 0.9492,
+      "mask_area_px": 8414,
+      "mask_bbox": [
+        386.0,
+        241.0,
+        512.0,
+        403.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9341,
+      "mask_bbox_vs_prompt_iou": 0.9634,
+      "mask_inside_prompt_ratio": 0.9956,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9948,
+      "n_components": 6
+    },
+    {
+      "idx": 40,
+      "id": "val_expand_008983",
+      "image_id": "06035_0000.png",
+      "obj_cls": "ship",
+      "instruction": "The right-most ship located at the bottom-right part of the pier.",
+      "gdino_box": [
+        444.24,
+        341.52,
+        479.17,
+        429.64
+      ],
+      "gdino_iou_vs_gt": 0.805,
+      "t_gdino_s": 0.391,
+      "t_sam3_s": 2.048,
+      "status": "OK",
+      "sam3_score": 0.9688,
+      "mask_area_px": 2082,
+      "mask_bbox": [
+        446.0,
+        342.0,
+        478.0,
+        431.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7854,
+      "mask_bbox_vs_prompt_iou": 0.8985,
+      "mask_inside_prompt_ratio": 0.9995,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 41,
+      "id": "val_expand_014897",
+      "image_id": "10727_0000.png",
+      "obj_cls": "ship",
+      "instruction": "The ship located at the bottom-right closer to middle of the image.",
+      "gdino_box": [
+        238.76,
+        304.46,
+        407.89,
+        455.11
+      ],
+      "gdino_iou_vs_gt": 0.8292,
+      "t_gdino_s": 0.48,
+      "t_sam3_s": 2.047,
+      "status": "OK",
+      "sam3_score": 0.9375,
+      "mask_area_px": 11584,
+      "mask_bbox": [
+        245.0,
+        291.0,
+        402.0,
+        451.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7995,
+      "mask_bbox_vs_prompt_iou": 0.8338,
+      "mask_inside_prompt_ratio": 0.9987,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9984,
+      "n_components": 5
+    },
+    {
+      "idx": 42,
+      "id": "val_expand_006020",
+      "image_id": "P2285_0017.png",
+      "obj_cls": "ship",
+      "instruction": "The small ship located at the bottom-left corner is the left-most among the ships.",
+      "gdino_box": [
+        114.11,
+        411.8,
+        169.27,
+        467.17
+      ],
+      "gdino_iou_vs_gt": 0.7724,
+      "t_gdino_s": 0.615,
+      "t_sam3_s": 1.641,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 1759,
+      "mask_bbox": [
+        115.0,
+        412.0,
+        171.0,
+        467.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.766,
+      "mask_bbox_vs_prompt_iou": 0.9477,
+      "mask_inside_prompt_ratio": 0.996,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 43,
+      "id": "val_expand_010863",
+      "image_id": "07547_0000.png",
+      "obj_cls": "ship",
+      "instruction": "The ship positioned in the top right corner of the image.",
+      "gdino_box": [
+        397.15,
+        55.99,
+        434.42,
+        141.73
+      ],
+      "gdino_iou_vs_gt": 0.7857,
+      "t_gdino_s": 0.628,
+      "t_sam3_s": 1.864,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 2467,
+      "mask_bbox": [
+        398.0,
+        59.0,
+        433.0,
+        142.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7705,
+      "mask_bbox_vs_prompt_iou": 0.9034,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 44,
+      "id": "val_expand_015990",
+      "image_id": "11588_0000.png",
+      "obj_cls": "ship",
+      "instruction": "The ship can be identified by its blue and white coloring, situated in the right section of the watery expanse.",
+      "gdino_box": [
+        395.48,
+        293.67,
+        458.29,
+        441.11
+      ],
+      "gdino_iou_vs_gt": 0.9143,
+      "t_gdino_s": 0.632,
+      "t_sam3_s": 2.633,
+      "status": "OK",
+      "sam3_score": 0.9766,
+      "mask_area_px": 6645,
+      "mask_bbox": [
+        397.0,
+        294.0,
+        457.0,
+        442.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9069,
+      "mask_bbox_vs_prompt_iou": 0.9476,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 45,
+      "id": "val_expand_001859",
+      "image_id": "P0949_0007.png",
+      "obj_cls": "ship",
+      "instruction": "The ship located at the right-most edge of the image.",
+      "gdino_box": [
+        470.17,
+        55.03,
+        491.16,
+        84.44
+      ],
+      "gdino_iou_vs_gt": 0.5777,
+      "t_gdino_s": 0.686,
+      "t_sam3_s": 2.782,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 438,
+      "mask_bbox": [
+        470.0,
+        55.0,
+        492.0,
+        85.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5744,
+      "mask_bbox_vs_prompt_iou": 0.9355,
+      "mask_inside_prompt_ratio": 0.9863,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 46,
+      "id": "val_expand_003014",
+      "image_id": "P1234_0041.png",
+      "obj_cls": "ship",
+      "instruction": "The ship located in the top-middle section of the image.",
+      "gdino_box": [
+        148.18,
+        192.94,
+        217.07,
+        245.04
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.555,
+      "t_sam3_s": 2.531,
+      "status": "OK",
+      "sam3_score": 0.9375,
+      "mask_area_px": 1132,
+      "mask_bbox": [
+        148.0,
+        195.0,
+        214.0,
+        243.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8782,
+      "mask_inside_prompt_ratio": 0.9982,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 47,
+      "id": "val_expand_012602",
+      "image_id": "08919_0000.png",
+      "obj_cls": "baseball-diamond",
+      "instruction": "The aerial view includes a small baseball field characterized by a distinct dirt infield.",
+      "gdino_box": [
+        105.84,
+        223.8,
+        456.04,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.9228,
+      "t_gdino_s": 0.429,
+      "t_sam3_s": 2.763,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 42808,
+      "mask_bbox": [
+        119.0,
+        232.0,
+        450.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8892,
+      "mask_bbox_vs_prompt_iou": 0.9183,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9999,
+      "n_components": 4
+    },
+    {
+      "idx": 48,
+      "id": "val_expand_009163",
+      "image_id": "06183_0000.png",
+      "obj_cls": "basketball-court",
+      "instruction": "The basketball court is distinguishable as a rectangular space with clear court markings, situated in the bottom-left corner of the image.",
+      "gdino_box": [
+        0.88,
+        435.55,
+        142.8,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.8865,
+      "t_gdino_s": 0.592,
+      "t_sam3_s": 2.888,
+      "status": "OK",
+      "sam3_score": 0.9258,
+      "mask_area_px": 5399,
+      "mask_bbox": [
+        0.0,
+        440.0,
+        135.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8918,
+      "mask_bbox_vs_prompt_iou": 0.8849,
+      "mask_inside_prompt_ratio": 0.9981,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 49,
+      "id": "val_expand_005983",
+      "image_id": "P2255_0000.png",
+      "obj_cls": "baseball-diamond",
+      "instruction": "The baseball diamond located towards the top of the image is surrounded on three sides by pathways.",
+      "gdino_box": [
+        140.53,
+        204.41,
+        226.69,
+        287.69
+      ],
+      "gdino_iou_vs_gt": 0.7836,
+      "t_gdino_s": 0.469,
+      "t_sam3_s": 2.797,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 4627,
+      "mask_bbox": [
+        142.0,
+        209.0,
+        226.0,
+        290.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7065,
+      "mask_bbox_vs_prompt_iou": 0.8971,
+      "mask_inside_prompt_ratio": 0.9963,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 50,
+      "id": "val_expand_000913",
+      "image_id": "P0457_0000.png",
+      "obj_cls": "baseball-diamond",
+      "instruction": "The baseball diamond is noticeable with its infield dirt contrasting against the surrounding green grass.",
+      "gdino_box": [
+        206.36,
+        283.14,
+        451.43,
+        508.64
+      ],
+      "gdino_iou_vs_gt": 0.7507,
+      "t_gdino_s": 0.641,
+      "t_sam3_s": 2.796,
+      "status": "OK",
+      "sam3_score": 0.9688,
+      "mask_area_px": 18713,
+      "mask_bbox": [
+        215.0,
+        290.0,
+        451.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7118,
+      "mask_bbox_vs_prompt_iou": 0.9205,
+      "mask_inside_prompt_ratio": 0.9935,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9949,
+      "n_components": 2
+    },
+    {
+      "idx": 51,
+      "id": "val_expand_000674",
+      "image_id": "P0336_0006.png",
+      "obj_cls": "swimming-pool",
+      "instruction": "The swimming pool in the image is irregularly shaped, located towards the middle-right of the frame.",
+      "gdino_box": [
+        272.87,
+        122.47,
+        396.89,
+        175.23
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.47,
+      "t_sam3_s": 3.08,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 4943,
+      "mask_bbox": [
+        274.0,
+        124.0,
+        397.0,
+        178.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9139,
+      "mask_inside_prompt_ratio": 0.9933,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 52,
+      "id": "val_expand_003621",
+      "image_id": "P1380_0005.png",
+      "obj_cls": "swimming-pool",
+      "instruction": "The swimming pool positioned at the top-right corner of the image.",
+      "gdino_box": [
+        428.51,
+        267.65,
+        512.0,
+        385.68
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.617,
+      "t_sam3_s": 2.755,
+      "status": "OK",
+      "sam3_score": 0.8945,
+      "mask_area_px": 4278,
+      "mask_bbox": [
+        435.0,
+        263.0,
+        512.0,
+        378.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.832,
+      "mask_inside_prompt_ratio": 0.9998,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9998,
+      "n_components": 2
+    },
+    {
+      "idx": 53,
+      "id": "val_expand_006280",
+      "image_id": "P2375_0006.png",
+      "obj_cls": "roundabout",
+      "instruction": "The roundabout is located at the bottom-middle of the image.",
+      "gdino_box": [
+        235.82,
+        350.14,
+        315.88,
+        432.55
+      ],
+      "gdino_iou_vs_gt": 0.8284,
+      "t_gdino_s": 0.472,
+      "t_sam3_s": 3.086,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 4717,
+      "mask_bbox": [
+        237.0,
+        354.0,
+        315.0,
+        431.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8668,
+      "mask_bbox_vs_prompt_iou": 0.9103,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 54,
+      "id": "val_expand_006441",
+      "image_id": "P2504_0016.png",
+      "obj_cls": "ground-track-field",
+      "instruction": "The ground-track field has large oval shape and is surrounding the soccer ball field in the top-left.",
+      "gdino_box": [
+        13.42,
+        0.06,
+        123.46,
+        107.69
+      ],
+      "gdino_iou_vs_gt": 0.8473,
+      "t_gdino_s": 0.662,
+      "t_sam3_s": 2.646,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 3793,
+      "mask_bbox": [
+        17.0,
+        0.0,
+        122.0,
+        107.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8117,
+      "mask_bbox_vs_prompt_iou": 0.9476,
+      "mask_inside_prompt_ratio": 0.995,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 55,
+      "id": "val_expand_000554",
+      "image_id": "P0242_0000.png",
+      "obj_cls": "soccer-ball-field",
+      "instruction": "The large green soccer ball field occupies a the top-left side of the image.",
+      "gdino_box": [
+        0.0,
+        96.26,
+        379.92,
+        310.75
+      ],
+      "gdino_iou_vs_gt": 0.606,
+      "t_gdino_s": 0.461,
+      "t_sam3_s": 3.058,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 5913,
+      "mask_bbox": [
+        0.0,
+        97.0,
+        374.0,
+        298.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6364,
+      "mask_bbox_vs_prompt_iou": 0.9225,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.7717,
+      "n_components": 9
+    },
+    {
+      "idx": 56,
+      "id": "val_expand_000838",
+      "image_id": "P0396_0004.png",
+      "obj_cls": "tennis-court",
+      "instruction": "The tennis court is positioned in the top-right of the image.",
+      "gdino_box": [
+        251.16,
+        77.88,
+        439.25,
+        282.08
+      ],
+      "gdino_iou_vs_gt": 0.9697,
+      "t_gdino_s": 0.624,
+      "t_sam3_s": 2.82,
+      "status": "OK",
+      "sam3_score": 0.9844,
+      "mask_area_px": 16736,
+      "mask_bbox": [
+        255.0,
+        82.0,
+        438.0,
+        282.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9371,
+      "mask_bbox_vs_prompt_iou": 0.9529,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 57,
+      "id": "val_expand_015588",
+      "image_id": "11273_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "The vehicle parked at the top-right of the image.",
+      "gdino_box": [
+        418.57,
+        85.87,
+        434.39,
+        120.31
+      ],
+      "gdino_iou_vs_gt": 0.5772,
+      "t_gdino_s": 0.497,
+      "t_sam3_s": 2.779,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 467,
+      "mask_bbox": [
+        419.0,
+        86.0,
+        434.0,
+        121.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5992,
+      "mask_bbox_vs_prompt_iou": 0.927,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 58,
+      "id": "val_expand_014629",
+      "image_id": "10512_0000.png",
+      "obj_cls": "tennis-court",
+      "instruction": "The tennis court is located at the bottom-right of the image.",
+      "gdino_box": [
+        330.9,
+        281.11,
+        422.24,
+        428.91
+      ],
+      "gdino_iou_vs_gt": 0.9133,
+      "t_gdino_s": 0.627,
+      "t_sam3_s": 2.674,
+      "status": "OK",
+      "sam3_score": 0.9805,
+      "mask_area_px": 8673,
+      "mask_bbox": [
+        333.0,
+        284.0,
+        422.0,
+        430.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8765,
+      "mask_bbox_vs_prompt_iou": 0.9485,
+      "mask_inside_prompt_ratio": 0.9999,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 59,
+      "id": "val_expand_013410",
+      "image_id": "09564_0000.png",
+      "obj_cls": "tennis-court",
+      "instruction": "The right-most tennis court at the bottom of the image can be identified by its rectangular blue surface.",
+      "gdino_box": [
+        298.3,
+        141.3,
+        511.19,
+        292.84
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.486,
+      "t_sam3_s": 2.849,
+      "status": "OK",
+      "sam3_score": 0.9766,
+      "mask_area_px": 26585,
+      "mask_bbox": [
+        302.0,
+        142.0,
+        512.0,
+        297.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9488,
+      "mask_inside_prompt_ratio": 0.9912,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9982,
+      "n_components": 9
+    },
+    {
+      "idx": 60,
+      "id": "val_expand_015899",
+      "image_id": "11514_0000.png",
+      "obj_cls": "tennis-court",
+      "instruction": "The tennis court is on the far right with a full view.",
+      "gdino_box": [
+        408.8,
+        188.07,
+        501.15,
+        382.31
+      ],
+      "gdino_iou_vs_gt": 0.9192,
+      "t_gdino_s": 0.638,
+      "t_sam3_s": 2.615,
+      "status": "OK",
+      "sam3_score": 0.9805,
+      "mask_area_px": 7506,
+      "mask_bbox": [
+        408.0,
+        190.0,
+        507.0,
+        384.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8538,
+      "mask_bbox_vs_prompt_iou": 0.9162,
+      "mask_inside_prompt_ratio": 0.9908,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9614,
+      "n_components": 15
+    },
+    {
+      "idx": 61,
+      "id": "val_expand_000846",
+      "image_id": "P0402_0000.png",
+      "obj_cls": "tennis-court",
+      "instruction": "The tennis court is the bottom-most court present in the image.",
+      "gdino_box": [
+        178.15,
+        422.03,
+        379.68,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.9675,
+      "t_gdino_s": 0.453,
+      "t_sam3_s": 2.919,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 11498,
+      "mask_bbox": [
+        182.0,
+        425.0,
+        378.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9266,
+      "mask_bbox_vs_prompt_iou": 0.9405,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 62,
+      "id": "val_expand_007265",
+      "image_id": "P2778_0029.png",
+      "obj_cls": "airplane",
+      "instruction": "The small plane connected on the middle-left side of the image.",
+      "gdino_box": [
+        0.04,
+        288.67,
+        133.05,
+        456.21
+      ],
+      "gdino_iou_vs_gt": 0.69,
+      "t_gdino_s": 0.666,
+      "t_sam3_s": 2.622,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 5338,
+      "mask_bbox": [
+        0.0,
+        296.0,
+        129.0,
+        453.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6271,
+      "mask_bbox_vs_prompt_iou": 0.9083,
+      "mask_inside_prompt_ratio": 0.9951,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9878,
+      "n_components": 4
+    },
+    {
+      "idx": 63,
+      "id": "val_expand_004072",
+      "image_id": "P1397_0086.png",
+      "obj_cls": "airplane",
+      "instruction": "The plane located on the bottom-left edge of the image.",
+      "gdino_box": [
+        66.3,
+        365.18,
+        237.93,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.9128,
+      "t_gdino_s": 0.479,
+      "t_sam3_s": 2.911,
+      "status": "OK",
+      "sam3_score": 0.9688,
+      "mask_area_px": 6735,
+      "mask_bbox": [
+        72.0,
+        363.0,
+        233.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9244,
+      "mask_bbox_vs_prompt_iou": 0.9252,
+      "mask_inside_prompt_ratio": 0.9994,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9993,
+      "n_components": 3
+    },
+    {
+      "idx": 64,
+      "id": "val_expand_007512",
+      "image_id": "P2802_0029.png",
+      "obj_cls": "vehicle",
+      "instruction": "The service vehicle located near the bottom-middle of the image.",
+      "gdino_box": [
+        173.32,
+        421.48,
+        198.22,
+        434.41
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.588,
+      "t_sam3_s": 2.984,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 251,
+      "mask_bbox": [
+        174.0,
+        422.0,
+        198.0,
+        435.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8859,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 65,
+      "id": "val_expand_003994",
+      "image_id": "P1397_0031.png",
+      "obj_cls": "airplane",
+      "instruction": "The largest small plane positioned on the bottom-right of the image.",
+      "gdino_box": [
+        345.76,
+        430.72,
+        510.02,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.8811,
+      "t_gdino_s": 0.486,
+      "t_sam3_s": 2.975,
+      "status": "OK",
+      "sam3_score": 0.9492,
+      "mask_area_px": 4828,
+      "mask_bbox": [
+        350.0,
+        436.0,
+        505.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7775,
+      "mask_bbox_vs_prompt_iou": 0.8823,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 66,
+      "id": "val_expand_002640",
+      "image_id": "P1088_0005.png",
+      "obj_cls": "airplane",
+      "instruction": "The plane positioned at the top left corner.",
+      "gdino_box": [
+        25.52,
+        271.29,
+        155.17,
+        394.2
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.665,
+      "t_sam3_s": 2.735,
+      "status": "OK",
+      "sam3_score": 0.9805,
+      "mask_area_px": 5021,
+      "mask_bbox": [
+        25.0,
+        274.0,
+        153.0,
+        393.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9483,
+      "mask_inside_prompt_ratio": 0.999,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 67,
+      "id": "val_expand_004120",
+      "image_id": "P1398_0004.png",
+      "obj_cls": "airplane",
+      "instruction": "The bottommost plane appears towards the bottom-right edge of the image.",
+      "gdino_box": [
+        344.89,
+        382.4,
+        486.78,
+        476.92
+      ],
+      "gdino_iou_vs_gt": 0.8777,
+      "t_gdino_s": 0.482,
+      "t_sam3_s": 2.845,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 5906,
+      "mask_bbox": [
+        351.0,
+        380.0,
+        483.0,
+        475.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8248,
+      "mask_bbox_vs_prompt_iou": 0.8904,
+      "mask_inside_prompt_ratio": 0.9953,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9998,
+      "n_components": 2
+    },
+    {
+      "idx": 68,
+      "id": "val_expand_007264",
+      "image_id": "P2778_0024.png",
+      "obj_cls": "airplane",
+      "instruction": "The plane is located on the left side of the tarmac.",
+      "gdino_box": [
+        0.06,
+        346.14,
+        109.36,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.8352,
+      "t_gdino_s": 0.648,
+      "t_sam3_s": 2.599,
+      "status": "OK",
+      "sam3_score": 0.9141,
+      "mask_area_px": 11212,
+      "mask_bbox": [
+        0.0,
+        351.0,
+        104.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7714,
+      "mask_bbox_vs_prompt_iou": 0.9225,
+      "mask_inside_prompt_ratio": 0.9943,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9341,
+      "n_components": 16
+    },
+    {
+      "idx": 69,
+      "id": "val_expand_004156",
+      "image_id": "P1398_0034.png",
+      "obj_cls": "airplane",
+      "instruction": "The left-most plane is small and located towards the upper section of the image.",
+      "gdino_box": [
+        0.18,
+        0.0,
+        206.81,
+        261.58
+      ],
+      "gdino_iou_vs_gt": 0.8926,
+      "t_gdino_s": 0.477,
+      "t_sam3_s": 3.181,
+      "status": "OK",
+      "sam3_score": 0.9688,
+      "mask_area_px": 19054,
+      "mask_bbox": [
+        0.0,
+        0.0,
+        198.0,
+        259.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8469,
+      "mask_bbox_vs_prompt_iou": 0.9471,
+      "mask_inside_prompt_ratio": 0.9984,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 70,
+      "id": "val_expand_000341",
+      "image_id": "P0173_0001.png",
+      "obj_cls": "airplane",
+      "instruction": "The plane is situated closer to the middle-right side of the image.",
+      "gdino_box": [
+        395.04,
+        168.83,
+        509.06,
+        293.82
+      ],
+      "gdino_iou_vs_gt": 0.8106,
+      "t_gdino_s": 0.656,
+      "t_sam3_s": 2.384,
+      "status": "OK",
+      "sam3_score": 0.9453,
+      "mask_area_px": 8224,
+      "mask_bbox": [
+        400.0,
+        171.0,
+        508.0,
+        292.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.766,
+      "mask_bbox_vs_prompt_iou": 0.9169,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9912,
+      "n_components": 11
+    },
+    {
+      "idx": 71,
+      "id": "val_expand_002832",
+      "image_id": "P1154_0006.png",
+      "obj_cls": "helicopter",
+      "instruction": "The small helicopter is positioned close to the right edge of the image.",
+      "gdino_box": [
+        289.83,
+        124.8,
+        512.0,
+        377.04
+      ],
+      "gdino_iou_vs_gt": 0.7247,
+      "t_gdino_s": 0.458,
+      "t_sam3_s": 2.73,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 17242,
+      "mask_bbox": [
+        315.0,
+        130.0,
+        511.0,
+        360.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5829,
+      "mask_bbox_vs_prompt_iou": 0.8044,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9886,
+      "n_components": 11
+    },
+    {
+      "idx": 72,
+      "id": "val_expand_014601",
+      "image_id": "10494_0000.png",
+      "obj_cls": "basketball-court",
+      "instruction": "The basketball court located furthest to the top-left in the image.",
+      "gdino_box": [
+        105.32,
+        78.1,
+        161.25,
+        178.98
+      ],
+      "gdino_iou_vs_gt": 0.8945,
+      "t_gdino_s": 0.617,
+      "t_sam3_s": 2.588,
+      "status": "OK",
+      "sam3_score": 0.957,
+      "mask_area_px": 3768,
+      "mask_bbox": [
+        106.0,
+        75.0,
+        163.0,
+        180.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8497,
+      "mask_bbox_vs_prompt_iou": 0.9207,
+      "mask_inside_prompt_ratio": 0.9798,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 73,
+      "id": "val_expand_001337",
+      "image_id": "P0673_0008.png",
+      "obj_cls": "basketball-court",
+      "instruction": "The top-most basketball court in the image.",
+      "gdino_box": [
+        77.82,
+        56.45,
+        286.49,
+        234.11
+      ],
+      "gdino_iou_vs_gt": 0.209,
+      "t_gdino_s": 0.462,
+      "t_sam3_s": 2.946,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 17850,
+      "mask_bbox": [
+        81.0,
+        60.0,
+        284.0,
+        236.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.1971,
+      "mask_bbox_vs_prompt_iou": 0.9436,
+      "mask_inside_prompt_ratio": 0.9997,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9844,
+      "n_components": 6
+    },
+    {
+      "idx": 74,
+      "id": "val_expand_015894",
+      "image_id": "11512_0000.png",
+      "obj_cls": "storage-tank",
+      "instruction": "The small storage tank located towards the top left of the image.",
+      "gdino_box": [
+        86.18,
+        285.71,
+        163.91,
+        362.4
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.644,
+      "t_sam3_s": 2.607,
+      "status": "OK",
+      "sam3_score": 0.9766,
+      "mask_area_px": 4587,
+      "mask_bbox": [
+        88.0,
+        287.0,
+        164.0,
+        363.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9518,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 75,
+      "id": "val_expand_009552",
+      "image_id": "06516_0000.png",
+      "obj_cls": "chimney",
+      "instruction": "The object in the middle-right of the image with a dark circular opening on the top and a conical body is a large chimney.",
+      "gdino_box": [
+        231.88,
+        120.4,
+        507.48,
+        363.08
+      ],
+      "gdino_iou_vs_gt": 0.9725,
+      "t_gdino_s": 0.49,
+      "t_sam3_s": 2.818,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 49713,
+      "mask_bbox": [
+        232.0,
+        127.0,
+        507.0,
+        362.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9441,
+      "mask_bbox_vs_prompt_iou": 0.9662,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9999,
+      "n_components": 4
+    },
+    {
+      "idx": 76,
+      "id": "val_expand_010566",
+      "image_id": "07314_0000.png",
+      "obj_cls": "storage-tank",
+      "instruction": "The large storage tank located on the right side of the image.",
+      "gdino_box": [
+        362.84,
+        254.42,
+        511.97,
+        405.28
+      ],
+      "gdino_iou_vs_gt": 0.912,
+      "t_gdino_s": 0.623,
+      "t_sam3_s": 2.667,
+      "status": "OK",
+      "sam3_score": 0.9844,
+      "mask_area_px": 16612,
+      "mask_bbox": [
+        367.0,
+        257.0,
+        511.0,
+        406.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8894,
+      "mask_bbox_vs_prompt_iou": 0.9448,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 77,
+      "id": "val_expand_006824",
+      "image_id": "P2645_0046.png",
+      "obj_cls": "storage-tank",
+      "instruction": "The larger circular storage tank can be spotted at the bottom-right section of the image.",
+      "gdino_box": [
+        474.49,
+        125.4,
+        512.0,
+        173.98
+      ],
+      "gdino_iou_vs_gt": 0.869,
+      "t_gdino_s": 0.529,
+      "t_sam3_s": 2.27,
+      "status": "OK",
+      "sam3_score": 0.9375,
+      "mask_area_px": 1453,
+      "mask_bbox": [
+        476.0,
+        127.0,
+        512.0,
+        174.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.861,
+      "mask_bbox_vs_prompt_iou": 0.9277,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 78,
+      "id": "val_expand_003566",
+      "image_id": "P1376_0090.png",
+      "obj_cls": "storage-tank",
+      "instruction": "The storage tank positioned in the lower-middle portion of the image.",
+      "gdino_box": [
+        140.03,
+        410.84,
+        187.26,
+        449.3
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.651,
+      "t_sam3_s": 2.507,
+      "status": "OK",
+      "sam3_score": 0.9414,
+      "mask_area_px": 1319,
+      "mask_bbox": [
+        140.0,
+        412.0,
+        187.0,
+        450.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9467,
+      "mask_inside_prompt_ratio": 0.9985,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 79,
+      "id": "val_expand_014871",
+      "image_id": "10704_0000.png",
+      "obj_cls": "ground-track-field",
+      "instruction": "The small ground track field is located towards the top-middle section of the image.",
+      "gdino_box": [
+        112.78,
+        366.83,
+        224.19,
+        486.17
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.391,
+      "t_sam3_s": 2.543,
+      "status": "OK",
+      "sam3_score": 0.9023,
+      "mask_area_px": 6300,
+      "mask_bbox": [
+        117.0,
+        369.0,
+        220.0,
+        484.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8909,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9892,
+      "n_components": 7
+    },
+    {
+      "idx": 80,
+      "id": "val_expand_004303",
+      "image_id": "P1432_0032.png",
+      "obj_cls": "basketball-court",
+      "instruction": "The top-most basketball court is near the top left corner of the image.",
+      "gdino_box": [
+        0.04,
+        86.79,
+        68.37,
+        187.67
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.52,
+      "t_sam3_s": 2.38,
+      "status": "OK",
+      "sam3_score": 0.9375,
+      "mask_area_px": 5059,
+      "mask_bbox": [
+        0.0,
+        87.0,
+        70.0,
+        186.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9584,
+      "mask_inside_prompt_ratio": 0.984,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 81,
+      "id": "val_expand_006269",
+      "image_id": "P2363_0019.png",
+      "obj_cls": "bridge",
+      "instruction": "The bridge is in the bottom section of the image.",
+      "gdino_box": [
+        251.95,
+        314.91,
+        423.18,
+        439.05
+      ],
+      "gdino_iou_vs_gt": 0.909,
+      "t_gdino_s": 0.465,
+      "t_sam3_s": 2.508,
+      "status": "OK",
+      "sam3_score": 0.9062,
+      "mask_area_px": 6934,
+      "mask_bbox": [
+        255.0,
+        316.0,
+        422.0,
+        437.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9385,
+      "mask_bbox_vs_prompt_iou": 0.9506,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 82,
+      "id": "val_expand_003237",
+      "image_id": "P1315_0011.png",
+      "obj_cls": "bridge",
+      "instruction": "The small bridge positioned in the middle-right of the image.",
+      "gdino_box": [
+        465.74,
+        198.75,
+        512.0,
+        291.64
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.579,
+      "t_sam3_s": 2.336,
+      "status": "OK",
+      "sam3_score": 0.918,
+      "mask_area_px": 1373,
+      "mask_bbox": [
+        462.0,
+        202.0,
+        512.0,
+        287.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8521,
+      "mask_inside_prompt_ratio": 0.9578,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 83,
+      "id": "val_expand_007055",
+      "image_id": "P2722_0011.png",
+      "obj_cls": "bridge",
+      "instruction": "The bridge visible in the image crosses over a curve of the waterway in the top-left area.",
+      "gdino_box": [
+        39.17,
+        9.2,
+        99.16,
+        34.9
+      ],
+      "gdino_iou_vs_gt": 0.7794,
+      "t_gdino_s": 0.456,
+      "t_sam3_s": 2.64,
+      "status": "OK",
+      "sam3_score": 0.8867,
+      "mask_area_px": 784,
+      "mask_bbox": [
+        37.0,
+        11.0,
+        103.0,
+        37.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.7665,
+      "mask_bbox_vs_prompt_iou": 0.7861,
+      "mask_inside_prompt_ratio": 0.949,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 84,
+      "id": "val_expand_004722",
+      "image_id": "P1541_0036.png",
+      "obj_cls": "bridge",
+      "instruction": "The bridge located in the top-middle area of the image.",
+      "gdino_box": [
+        207.17,
+        50.83,
+        230.71,
+        76.85
+      ],
+      "gdino_iou_vs_gt": 0.4568,
+      "t_gdino_s": 0.568,
+      "t_sam3_s": 2.418,
+      "status": "OK",
+      "sam3_score": 0.8438,
+      "mask_area_px": 234,
+      "mask_bbox": [
+        209.0,
+        51.0,
+        229.0,
+        77.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5333,
+      "mask_bbox_vs_prompt_iou": 0.8401,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 85,
+      "id": "val_expand_011009",
+      "image_id": "07669_0000.png",
+      "obj_cls": "bridge",
+      "instruction": "The bridge located in the lower half of the frame.",
+      "gdino_box": [
+        164.6,
+        292.73,
+        512.0,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.7073,
+      "t_gdino_s": 0.436,
+      "t_sam3_s": 2.702,
+      "status": "OK",
+      "sam3_score": 0.9492,
+      "mask_area_px": 17857,
+      "mask_bbox": [
+        157.0,
+        303.0,
+        512.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6646,
+      "mask_bbox_vs_prompt_iou": 0.9337,
+      "mask_inside_prompt_ratio": 0.9991,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 86,
+      "id": "val_expand_010343",
+      "image_id": "07148_0000.png",
+      "obj_cls": "airport",
+      "instruction": "The airport in the image is identifiable by its long runway extending towards the right-hand side of the image.",
+      "gdino_box": [
+        267.11,
+        335.31,
+        511.72,
+        471.69
+      ],
+      "gdino_iou_vs_gt": 0.4904,
+      "t_gdino_s": 0.466,
+      "t_sam3_s": 2.422,
+      "status": "OK",
+      "sam3_score": 0.9062,
+      "mask_area_px": 8644,
+      "mask_bbox": [
+        281.0,
+        349.0,
+        512.0,
+        465.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.4168,
+      "mask_bbox_vs_prompt_iou": 0.8015,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.933,
+      "n_components": 19
+    },
+    {
+      "idx": 87,
+      "id": "val_expand_015779",
+      "image_id": "11417_0000.png",
+      "obj_cls": "windmill",
+      "instruction": "The windmill placed in the top section of the middle-right area of the image, among the agricultural fields.",
+      "gdino_box": [
+        405.91,
+        313.97,
+        435.29,
+        330.69
+      ],
+      "gdino_iou_vs_gt": 0.599,
+      "t_gdino_s": 0.468,
+      "t_sam3_s": 2.317,
+      "status": "OK",
+      "sam3_score": 0.9023,
+      "mask_area_px": 271,
+      "mask_bbox": [
+        409.0,
+        317.0,
+        436.0,
+        332.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.3928,
+      "mask_bbox_vs_prompt_iou": 0.6712,
+      "mask_inside_prompt_ratio": 0.9889,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 88,
+      "id": "val_expand_009584",
+      "image_id": "06536_0000.png",
+      "obj_cls": "windmill",
+      "instruction": "The windmill with its blades spread out is positioned at the bottom of the image.",
+      "gdino_box": [
+        328.02,
+        440.93,
+        432.31,
+        511.84
+      ],
+      "gdino_iou_vs_gt": 0.4765,
+      "t_gdino_s": 0.611,
+      "t_sam3_s": 2.162,
+      "status": "OK",
+      "sam3_score": 0.9531,
+      "mask_area_px": 1755,
+      "mask_bbox": [
+        339.0,
+        443.0,
+        430.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.4046,
+      "mask_bbox_vs_prompt_iou": 0.8455,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 89,
+      "id": "val_expand_010722",
+      "image_id": "07442_0000.png",
+      "obj_cls": "windmill",
+      "instruction": "One windmill stands nearly at the center of the image.",
+      "gdino_box": [
+        280.56,
+        191.17,
+        315.16,
+        229.22
+      ],
+      "gdino_iou_vs_gt": 0.5743,
+      "t_gdino_s": 0.448,
+      "t_sam3_s": 2.313,
+      "status": "OK",
+      "sam3_score": 0.9102,
+      "mask_area_px": 283,
+      "mask_bbox": [
+        285.0,
+        196.0,
+        316.0,
+        229.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5617,
+      "mask_bbox_vs_prompt_iou": 0.7405,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9717,
+      "n_components": 2
+    },
+    {
+      "idx": 90,
+      "id": "val_expand_009882",
+      "image_id": "06782_0000.png",
+      "obj_cls": "overpass",
+      "instruction": "In the bottom-left corner of the image, there is the larger overpass.",
+      "gdino_box": [
+        130.51,
+        333.96,
+        155.29,
+        469.52
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.573,
+      "t_sam3_s": 2.31,
+      "status": "OK",
+      "sam3_score": 0.9258,
+      "mask_area_px": 2566,
+      "mask_bbox": [
+        132.0,
+        334.0,
+        154.0,
+        472.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.8733,
+      "mask_inside_prompt_ratio": 0.9957,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 91,
+      "id": "val_expand_010780",
+      "image_id": "07482_0000.png",
+      "obj_cls": "overpass",
+      "instruction": "The overpass located in the bottom-right of the image.",
+      "gdino_box": [
+        348.18,
+        329.5,
+        390.69,
+        378.35
+      ],
+      "gdino_iou_vs_gt": 0.568,
+      "t_gdino_s": 0.437,
+      "t_sam3_s": 2.388,
+      "status": "OK",
+      "sam3_score": 0.8555,
+      "mask_area_px": 642,
+      "mask_bbox": [
+        345.0,
+        329.0,
+        392.0,
+        380.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.5665,
+      "mask_bbox_vs_prompt_iou": 0.8663,
+      "mask_inside_prompt_ratio": 0.9393,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 92,
+      "id": "val_expand_012323",
+      "image_id": "08702_0000.png",
+      "obj_cls": "vehicle",
+      "instruction": "A small vehicle is situated on the right side of the image.",
+      "gdino_box": [
+        478.64,
+        145.05,
+        511.73,
+        183.34
+      ],
+      "gdino_iou_vs_gt": 0.6458,
+      "t_gdino_s": 0.589,
+      "t_sam3_s": 2.301,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 621,
+      "mask_bbox": [
+        482.0,
+        145.0,
+        510.0,
+        184.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6012,
+      "mask_bbox_vs_prompt_iou": 0.8332,
+      "mask_inside_prompt_ratio": 0.9936,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 93,
+      "id": "val_expand_009536",
+      "image_id": "06501_0000.png",
+      "obj_cls": "ground-track-field",
+      "instruction": "The ground track and field area is visible at the top portion of the image.",
+      "gdino_box": [
+        352.31,
+        279.63,
+        480.73,
+        511.95
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.469,
+      "t_sam3_s": 2.663,
+      "status": "OK",
+      "sam3_score": 0.9805,
+      "mask_area_px": 26919,
+      "mask_bbox": [
+        356.0,
+        284.0,
+        482.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9436,
+      "mask_inside_prompt_ratio": 0.9987,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9999,
+      "n_components": 2
+    },
+    {
+      "idx": 94,
+      "id": "val_expand_014560",
+      "image_id": "10465_0000.png",
+      "obj_cls": "trainstation",
+      "instruction": "The train station occupies a significant area at the bottom of the image.",
+      "gdino_box": [
+        28.54,
+        377.91,
+        420.41,
+        448.33
+      ],
+      "gdino_iou_vs_gt": 0.9151,
+      "t_gdino_s": 0.477,
+      "t_sam3_s": 2.623,
+      "status": "OK",
+      "sam3_score": 0.957,
+      "mask_area_px": 16070,
+      "mask_bbox": [
+        27.0,
+        383.0,
+        428.0,
+        450.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9151,
+      "mask_bbox_vs_prompt_iou": 0.887,
+      "mask_inside_prompt_ratio": 0.9989,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9999,
+      "n_components": 2
+    },
+    {
+      "idx": 95,
+      "id": "val_expand_012396",
+      "image_id": "08757_0000.png",
+      "obj_cls": "trainstation",
+      "instruction": "The train station located in the bottom right part of the image.",
+      "gdino_box": [
+        180.54,
+        300.6,
+        511.87,
+        505.59
+      ],
+      "gdino_iou_vs_gt": 0.96,
+      "t_gdino_s": 0.387,
+      "t_sam3_s": 2.543,
+      "status": "OK",
+      "sam3_score": 0.9648,
+      "mask_area_px": 45634,
+      "mask_bbox": [
+        185.0,
+        306.0,
+        511.0,
+        500.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9279,
+      "mask_bbox_vs_prompt_iou": 0.9312,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9941,
+      "n_components": 20
+    },
+    {
+      "idx": 96,
+      "id": "val_expand_010882",
+      "image_id": "07561_0000.png",
+      "obj_cls": "expressway-service-area",
+      "instruction": "The service area situated towards the middle-left of the image.",
+      "gdino_box": [
+        227.12,
+        376.47,
+        319.25,
+        511.77
+      ],
+      "gdino_iou_vs_gt": 0.0072,
+      "t_gdino_s": 0.577,
+      "t_sam3_s": 2.139,
+      "status": "OK",
+      "sam3_score": 0.918,
+      "mask_area_px": 8199,
+      "mask_bbox": [
+        231.0,
+        371.0,
+        318.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.9082,
+      "mask_inside_prompt_ratio": 0.9952,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9946,
+      "n_components": 4
+    },
+    {
+      "idx": 97,
+      "id": "val_expand_010194",
+      "image_id": "07031_0000.png",
+      "obj_cls": "chimney",
+      "instruction": "The chimney is located at the middle-right part of the image.",
+      "gdino_box": [
+        286.29,
+        183.15,
+        511.86,
+        398.24
+      ],
+      "gdino_iou_vs_gt": 0.9613,
+      "t_gdino_s": 0.448,
+      "t_sam3_s": 2.212,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 35054,
+      "mask_bbox": [
+        288.0,
+        186.0,
+        512.0,
+        395.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.9595,
+      "mask_bbox_vs_prompt_iou": 0.9637,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9999,
+      "n_components": 2
+    },
+    {
+      "idx": 98,
+      "id": "val_expand_012139",
+      "image_id": "08573_0000.png",
+      "obj_cls": "golffield",
+      "instruction": "The golf field visible in the image is characterized by open clearings amidst densely forested areas and is equipped with pathways for navigation and gameplay.",
+      "gdino_box": [
+        0.27,
+        0.73,
+        511.74,
+        512.0
+      ],
+      "gdino_iou_vs_gt": 0.6724,
+      "t_gdino_s": 0.607,
+      "t_sam3_s": 2.145,
+      "status": "OK",
+      "sam3_score": 0.9727,
+      "mask_area_px": 178144,
+      "mask_bbox": [
+        2.0,
+        1.0,
+        512.0,
+        511.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.6742,
+      "mask_bbox_vs_prompt_iou": 0.9936,
+      "mask_inside_prompt_ratio": 1.0,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.963,
+      "n_components": 180
+    },
+    {
+      "idx": 99,
+      "id": "val_expand_013589",
+      "image_id": "09706_0000.png",
+      "obj_cls": "expressway-toll-station",
+      "instruction": "The expressway toll station is positioned in the middle-left part of the image.",
+      "gdino_box": [
+        455.96,
+        339.8,
+        482.11,
+        364.52
+      ],
+      "gdino_iou_vs_gt": 0.0,
+      "t_gdino_s": 0.454,
+      "t_sam3_s": 2.578,
+      "status": "OK",
+      "sam3_score": 0.8438,
+      "mask_area_px": 287,
+      "mask_bbox": [
+        455.0,
+        341.0,
+        485.0,
+        367.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.0,
+      "mask_bbox_vs_prompt_iou": 0.7581,
+      "mask_inside_prompt_ratio": 0.9338,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 1.0,
+      "n_components": 1
+    },
+    {
+      "idx": 100,
+      "id": "val_expand_013114",
+      "image_id": "09327_0000.png",
+      "obj_cls": "dam",
+      "instruction": "The dam shown in the image has a complex structure with several levels or stages and occupies a large area from the center to the right side of the image.",
+      "gdino_box": [
+        79.5,
+        185.58,
+        511.55,
+        509.23
+      ],
+      "gdino_iou_vs_gt": 0.7499,
+      "t_gdino_s": 0.619,
+      "t_sam3_s": 2.298,
+      "status": "OK",
+      "sam3_score": 0.9609,
+      "mask_area_px": 74925,
+      "mask_bbox": [
+        129.0,
+        207.0,
+        512.0,
+        512.0
+      ],
+      "mask_bbox_vs_gt_iou": 0.8671,
+      "mask_bbox_vs_prompt_iou": 0.8198,
+      "mask_inside_prompt_ratio": 0.9993,
+      "mask_prompt_mismatch": false,
+      "largest_cc_ratio": 0.9996,
+      "n_components": 3
+    }
+  ]
+}

@@ -1,0 +1,1635 @@
+{
+  "cls_100": [
+    {
+      "id": "detref_airplane_0001",
+      "image": "05910_0000.png",
+      "prompt": "airplane .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.5835
+      ],
+      "latency_s": 0.284,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airplane_0002",
+      "image": "06046_0000.png",
+      "prompt": "airplane .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9129
+      ],
+      "latency_s": 0.305,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airplane_0003",
+      "image": "06081_0000.png",
+      "prompt": "airplane .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8997
+      ],
+      "latency_s": 0.244,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airplane_0004",
+      "image": "06227_0000.png",
+      "prompt": "airplane .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9443
+      ],
+      "latency_s": 0.274,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airport_0001",
+      "image": "05927_0000.png",
+      "prompt": "airport .",
+      "n_det": 1,
+      "n_pre_nms": 2,
+      "scores": [
+        0.3031
+      ],
+      "latency_s": 0.297,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airport_0002",
+      "image": "05978_0000.png",
+      "prompt": "airport .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.5389
+      ],
+      "latency_s": 0.273,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airport_0003",
+      "image": "06129_0000.png",
+      "prompt": "airport .",
+      "n_det": 1,
+      "n_pre_nms": 3,
+      "scores": [
+        0.3314
+      ],
+      "latency_s": 0.249,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_airport_0004",
+      "image": "06156_0000.png",
+      "prompt": "airport .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.3152,
+        0.3001
+      ],
+      "latency_s": 0.245,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_baseball_diamond_0001",
+      "image": "05897_0000.png",
+      "prompt": "baseball diamond .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9403
+      ],
+      "latency_s": 0.297,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_baseball_diamond_0002",
+      "image": "05930_0000.png",
+      "prompt": "baseball diamond .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9373
+      ],
+      "latency_s": 0.335,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_baseball_diamond_0003",
+      "image": "05972_0000.png",
+      "prompt": "baseball diamond .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.7573,
+        0.4116
+      ],
+      "latency_s": 0.345,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_baseball_diamond_0004",
+      "image": "05990_0000.png",
+      "prompt": "baseball diamond .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.5851
+      ],
+      "latency_s": 0.298,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_basketball_court_0001",
+      "image": "05865_0000.png",
+      "prompt": "basketball court .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.9137,
+        0.845
+      ],
+      "latency_s": 0.299,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_basketball_court_0002",
+      "image": "05974_0000.png",
+      "prompt": "basketball court .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9655
+      ],
+      "latency_s": 0.318,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_basketball_court_0003",
+      "image": "06033_0000.png",
+      "prompt": "basketball court .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9689
+      ],
+      "latency_s": 0.354,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_basketball_court_0004",
+      "image": "06063_0000.png",
+      "prompt": "basketball court .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9676
+      ],
+      "latency_s": 0.311,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_bridge_0001",
+      "image": "05909_0000.png",
+      "prompt": "bridge .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.676
+      ],
+      "latency_s": 0.328,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_bridge_0002",
+      "image": "05918_0000.png",
+      "prompt": "bridge .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9672
+      ],
+      "latency_s": 0.314,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_bridge_0003",
+      "image": "06020_0000.png",
+      "prompt": "bridge .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7096
+      ],
+      "latency_s": 0.308,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_bridge_0004",
+      "image": "06088_0000.png",
+      "prompt": "bridge .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.5399
+      ],
+      "latency_s": 0.296,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_chimney_0001",
+      "image": "05919_0000.png",
+      "prompt": "chimney .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9578
+      ],
+      "latency_s": 0.277,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_chimney_0002",
+      "image": "05942_0000.png",
+      "prompt": "chimney .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9368
+      ],
+      "latency_s": 0.271,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_chimney_0003",
+      "image": "06092_0000.png",
+      "prompt": "chimney .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9751
+      ],
+      "latency_s": 0.283,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_chimney_0004",
+      "image": "06104_0000.png",
+      "prompt": "chimney .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9759
+      ],
+      "latency_s": 0.28,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_container_crane_0001",
+      "image": "P2733_0027.png",
+      "prompt": "container crane .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.274,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_container_crane_0002",
+      "image": "P2733_0029.png",
+      "prompt": "container crane .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.283,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_container_crane_0003",
+      "image": "P2733_0033.png",
+      "prompt": "container crane .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.279,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_dam_0001",
+      "image": "05979_0000.png",
+      "prompt": "dam .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.317,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_dam_0002",
+      "image": "05998_0000.png",
+      "prompt": "dam .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.278,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_dam_0003",
+      "image": "06193_0000.png",
+      "prompt": "dam .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.281,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_dam_0004",
+      "image": "06213_0000.png",
+      "prompt": "dam .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.3238
+      ],
+      "latency_s": 0.318,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_service_area_0001",
+      "image": "05886_0000.png",
+      "prompt": "expressway service area .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7118
+      ],
+      "latency_s": 0.328,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_service_area_0002",
+      "image": "05936_0000.png",
+      "prompt": "expressway service area .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.264,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_expressway_service_area_0003",
+      "image": "06113_0000.png",
+      "prompt": "expressway service area .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8438
+      ],
+      "latency_s": 0.24,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_service_area_0004",
+      "image": "06199_0000.png",
+      "prompt": "expressway service area .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.4979
+      ],
+      "latency_s": 0.249,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_toll_station_0001",
+      "image": "05872_0000.png",
+      "prompt": "expressway toll station .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8365
+      ],
+      "latency_s": 0.303,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_toll_station_0002",
+      "image": "05947_0000.png",
+      "prompt": "expressway toll station .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8209
+      ],
+      "latency_s": 0.271,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_expressway_toll_station_0003",
+      "image": "06009_0000.png",
+      "prompt": "expressway toll station .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.6272
+      ],
+      "latency_s": 0.31,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_expressway_toll_station_0004",
+      "image": "06169_0000.png",
+      "prompt": "expressway toll station .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8555
+      ],
+      "latency_s": 0.306,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_golffield_0001",
+      "image": "05935_0000.png",
+      "prompt": "golffield .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.278,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_golffield_0002",
+      "image": "06005_0000.png",
+      "prompt": "golffield .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.271,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_golffield_0003",
+      "image": "06047_0000.png",
+      "prompt": "golffield .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.258,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_golffield_0004",
+      "image": "06296_0000.png",
+      "prompt": "golffield .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.254,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_ground_track_field_0001",
+      "image": "05879_0000.png",
+      "prompt": "ground track field .",
+      "n_det": 1,
+      "n_pre_nms": 2,
+      "scores": [
+        0.3978
+      ],
+      "latency_s": 0.246,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_ground_track_field_0002",
+      "image": "05893_0000.png",
+      "prompt": "ground track field .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7865
+      ],
+      "latency_s": 0.305,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_ground_track_field_0003",
+      "image": "05911_0000.png",
+      "prompt": "ground track field .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7313
+      ],
+      "latency_s": 0.304,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_ground_track_field_0004",
+      "image": "05946_0000.png",
+      "prompt": "ground track field .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.6008
+      ],
+      "latency_s": 0.257,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_harbor_0001",
+      "image": "06011_0000.png",
+      "prompt": "harbor .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.254,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_harbor_0002",
+      "image": "06351_0000.png",
+      "prompt": "harbor .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.255,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_harbor_0003",
+      "image": "06639_0000.png",
+      "prompt": "harbor .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.254,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_harbor_0004",
+      "image": "06722_0000.png",
+      "prompt": "harbor .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.247,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_helicopter_0001",
+      "image": "P0168_0013.png",
+      "prompt": "helicopter .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.3,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_helicopter_0002",
+      "image": "P1149_0020.png",
+      "prompt": "helicopter .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.303,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_helicopter_0003",
+      "image": "P1149_0021.png",
+      "prompt": "helicopter .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.313,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_helicopter_0004",
+      "image": "P1149_0023.png",
+      "prompt": "helicopter .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.331,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_helicopter_0005",
+      "image": "P1149_0024.png",
+      "prompt": "helicopter .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.35,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_overpass_0001",
+      "image": "05881_0000.png",
+      "prompt": "overpass .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.5509
+      ],
+      "latency_s": 0.303,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_overpass_0002",
+      "image": "05966_0000.png",
+      "prompt": "overpass .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8413
+      ],
+      "latency_s": 0.284,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_overpass_0003",
+      "image": "05981_0000.png",
+      "prompt": "overpass .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.93
+      ],
+      "latency_s": 0.334,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_overpass_0004",
+      "image": "06045_0000.png",
+      "prompt": "overpass .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8816
+      ],
+      "latency_s": 0.347,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_roundabout_0001",
+      "image": "P0075_0001.png",
+      "prompt": "roundabout .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9417
+      ],
+      "latency_s": 0.349,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_roundabout_0002",
+      "image": "P0079_0003.png",
+      "prompt": "roundabout .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9299
+      ],
+      "latency_s": 0.335,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_roundabout_0003",
+      "image": "P0081_0000.png",
+      "prompt": "roundabout .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9405
+      ],
+      "latency_s": 0.323,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_roundabout_0004",
+      "image": "P0904_0003.png",
+      "prompt": "roundabout .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7955
+      ],
+      "latency_s": 0.306,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_ship_0001",
+      "image": "06023_0000.png",
+      "prompt": "ship .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.6369,
+        0.2977
+      ],
+      "latency_s": 0.265,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_ship_0002",
+      "image": "06035_0000.png",
+      "prompt": "ship .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.6257,
+        0.5391
+      ],
+      "latency_s": 0.31,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_ship_0003",
+      "image": "06060_0000.png",
+      "prompt": "ship .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.8803
+      ],
+      "latency_s": 0.306,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_ship_0004",
+      "image": "06064_0000.png",
+      "prompt": "ship .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9641
+      ],
+      "latency_s": 0.257,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_soccer_ball_field_0001",
+      "image": "P0143_0000.png",
+      "prompt": "soccer ball field .",
+      "n_det": 2,
+      "n_pre_nms": 4,
+      "scores": [
+        0.3325,
+        0.3099
+      ],
+      "latency_s": 0.26,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_soccer_ball_field_0002",
+      "image": "P0143_0001.png",
+      "prompt": "soccer ball field .",
+      "n_det": 1,
+      "n_pre_nms": 2,
+      "scores": [
+        0.3834
+      ],
+      "latency_s": 0.265,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_soccer_ball_field_0003",
+      "image": "P0143_0002.png",
+      "prompt": "soccer ball field .",
+      "n_det": 1,
+      "n_pre_nms": 3,
+      "scores": [
+        0.4419
+      ],
+      "latency_s": 0.238,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_soccer_ball_field_0004",
+      "image": "P0143_0003.png",
+      "prompt": "soccer ball field .",
+      "n_det": 1,
+      "n_pre_nms": 4,
+      "scores": [
+        0.4107
+      ],
+      "latency_s": 0.25,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_stadium_0001",
+      "image": "05931_0000.png",
+      "prompt": "stadium .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.3136
+      ],
+      "latency_s": 0.255,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_stadium_0002",
+      "image": "05951_0000.png",
+      "prompt": "stadium .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.255,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_stadium_0003",
+      "image": "06026_0000.png",
+      "prompt": "stadium .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.3209
+      ],
+      "latency_s": 0.261,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_stadium_0004",
+      "image": "06106_0000.png",
+      "prompt": "stadium .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.3337
+      ],
+      "latency_s": 0.314,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_storage_tank_0001",
+      "image": "05885_0000.png",
+      "prompt": "storage tank .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9795
+      ],
+      "latency_s": 0.249,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_storage_tank_0002",
+      "image": "06001_0000.png",
+      "prompt": "storage tank .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9452
+      ],
+      "latency_s": 0.252,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_storage_tank_0003",
+      "image": "06048_0000.png",
+      "prompt": "storage tank .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.4721
+      ],
+      "latency_s": 0.254,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_storage_tank_0004",
+      "image": "06136_0000.png",
+      "prompt": "storage tank .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9876
+      ],
+      "latency_s": 0.253,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_swimming_pool_0001",
+      "image": "P0060_0004.png",
+      "prompt": "swimming pool .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.332,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_swimming_pool_0002",
+      "image": "P0060_0015.png",
+      "prompt": "swimming pool .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.246,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_swimming_pool_0003",
+      "image": "P0060_0030.png",
+      "prompt": "swimming pool .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.251,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_swimming_pool_0004",
+      "image": "P0060_0031.png",
+      "prompt": "swimming pool .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.247,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_tennis_court_0001",
+      "image": "05873_0000.png",
+      "prompt": "tennis court .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9752
+      ],
+      "latency_s": 0.264,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_tennis_court_0002",
+      "image": "05934_0000.png",
+      "prompt": "tennis court .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.7578,
+        0.6762
+      ],
+      "latency_s": 0.242,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_tennis_court_0003",
+      "image": "05943_0000.png",
+      "prompt": "tennis court .",
+      "n_det": 3,
+      "n_pre_nms": 3,
+      "scores": [
+        0.8168,
+        0.526,
+        0.3537
+      ],
+      "latency_s": 0.25,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_tennis_court_0004",
+      "image": "05955_0000.png",
+      "prompt": "tennis court .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9677
+      ],
+      "latency_s": 0.253,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_trainstation_0001",
+      "image": "05871_0000.png",
+      "prompt": "trainstation .",
+      "n_det": 1,
+      "n_pre_nms": 2,
+      "scores": [
+        0.3637
+      ],
+      "latency_s": 0.252,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_trainstation_0002",
+      "image": "05991_0000.png",
+      "prompt": "trainstation .",
+      "n_det": 0,
+      "n_pre_nms": 0,
+      "scores": [],
+      "latency_s": 0.25,
+      "status": "no_detection",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_trainstation_0003",
+      "image": "06003_0000.png",
+      "prompt": "trainstation .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9498
+      ],
+      "latency_s": 0.253,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_trainstation_0004",
+      "image": "06053_0000.png",
+      "prompt": "trainstation .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.7186
+      ],
+      "latency_s": 0.252,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_vehicle_0001",
+      "image": "05870_0000.png",
+      "prompt": "vehicle .",
+      "n_det": 2,
+      "n_pre_nms": 2,
+      "scores": [
+        0.6371,
+        0.607
+      ],
+      "latency_s": 0.255,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_vehicle_0002",
+      "image": "05896_0000.png",
+      "prompt": "vehicle .",
+      "n_det": 3,
+      "n_pre_nms": 3,
+      "scores": [
+        0.6097,
+        0.4018,
+        0.274
+      ],
+      "latency_s": 0.255,
+      "status": "success",
+      "single_ref_hit": false
+    },
+    {
+      "id": "detref_vehicle_0003",
+      "image": "05908_0000.png",
+      "prompt": "vehicle .",
+      "n_det": 3,
+      "n_pre_nms": 3,
+      "scores": [
+        0.5505,
+        0.4047,
+        0.3341
+      ],
+      "latency_s": 0.243,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_vehicle_0004",
+      "image": "05914_0000.png",
+      "prompt": "vehicle .",
+      "n_det": 3,
+      "n_pre_nms": 3,
+      "scores": [
+        0.679,
+        0.5325,
+        0.483
+      ],
+      "latency_s": 0.256,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_windmill_0001",
+      "image": "05883_0000.png",
+      "prompt": "windmill .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9613
+      ],
+      "latency_s": 0.247,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_windmill_0002",
+      "image": "05917_0000.png",
+      "prompt": "windmill .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9782
+      ],
+      "latency_s": 0.25,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_windmill_0003",
+      "image": "05939_0000.png",
+      "prompt": "windmill .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.9679
+      ],
+      "latency_s": 0.247,
+      "status": "success",
+      "single_ref_hit": true
+    },
+    {
+      "id": "detref_windmill_0004",
+      "image": "05985_0000.png",
+      "prompt": "windmill .",
+      "n_det": 1,
+      "n_pre_nms": 1,
+      "scores": [
+        0.879
+      ],
+      "latency_s": 0.299,
+      "status": "success",
+      "single_ref_hit": true
+    }
+  ],
+  "validation_20": [
+    {
+      "id": "detval_001",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship .",
+      "n_det": 2,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.5922,
+        0.3469
+      ],
+      "latency_s": 4.606
+    },
+    {
+      "id": "detval_002",
+      "type": "single_class",
+      "image": "P1508_0031.png",
+      "prompt": "vehicle .",
+      "n_det": 1,
+      "labels": [
+        "vehicle"
+      ],
+      "scores": [
+        0.6223
+      ],
+      "latency_s": 0.22
+    },
+    {
+      "id": "detval_003",
+      "type": "single_class",
+      "image": "P1390_0020.png",
+      "prompt": "airplane .",
+      "n_det": 4,
+      "labels": [
+        "airplane"
+      ],
+      "scores": [
+        0.3752,
+        0.3582,
+        0.3099,
+        0.2897
+      ],
+      "latency_s": 0.228
+    },
+    {
+      "id": "detval_004",
+      "type": "single_class",
+      "image": "P1809_0017.png",
+      "prompt": "storage tank .",
+      "n_det": 1,
+      "labels": [
+        "storage tank"
+      ],
+      "scores": [
+        0.8816
+      ],
+      "latency_s": 0.222
+    },
+    {
+      "id": "detval_005",
+      "type": "multi_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship . vehicle .",
+      "n_det": 5,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.5314,
+        0.3824,
+        0.3389,
+        0.316,
+        0.2732
+      ],
+      "latency_s": 0.242
+    },
+    {
+      "id": "detval_006",
+      "type": "multi_class",
+      "image": "P1508_0031.png",
+      "prompt": "vehicle . airplane .",
+      "n_det": 1,
+      "labels": [
+        "vehicle"
+      ],
+      "scores": [
+        0.472
+      ],
+      "latency_s": 0.242
+    },
+    {
+      "id": "detval_007",
+      "type": "multi_class",
+      "image": "P1390_0020.png",
+      "prompt": "airplane . vehicle . storage tank .",
+      "n_det": 6,
+      "labels": [
+        "airplane"
+      ],
+      "scores": [
+        0.4047,
+        0.3949,
+        0.3485,
+        0.3342,
+        0.2958,
+        0.2745
+      ],
+      "latency_s": 0.224
+    },
+    {
+      "id": "detval_008",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "windmill .",
+      "n_det": 0,
+      "labels": [],
+      "scores": [],
+      "latency_s": 0.222
+    },
+    {
+      "id": "detval_009",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "nonexistent_class",
+      "n_det": 0,
+      "labels": [],
+      "scores": [],
+      "latency_s": 0.24
+    },
+    {
+      "id": "detval_010",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship .",
+      "n_det": 2,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.5922,
+        0.3469
+      ],
+      "latency_s": 0.231
+    },
+    {
+      "id": "detval_011",
+      "type": "single_class",
+      "image": "P1508_0031.png",
+      "prompt": "ship .",
+      "n_det": 0,
+      "labels": [],
+      "scores": [],
+      "latency_s": 0.245
+    },
+    {
+      "id": "detval_012",
+      "type": "single_class",
+      "image": "P1390_0020.png",
+      "prompt": "ship .",
+      "n_det": 1,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.3082
+      ],
+      "latency_s": 0.26
+    },
+    {
+      "id": "detval_013",
+      "type": "single_class",
+      "image": "P1809_0017.png",
+      "prompt": "vehicle .",
+      "n_det": 5,
+      "labels": [
+        "vehicle"
+      ],
+      "scores": [
+        0.4571,
+        0.4455,
+        0.3948,
+        0.2836,
+        0.2647
+      ],
+      "latency_s": 0.243
+    },
+    {
+      "id": "detval_014",
+      "type": "multi_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship . vehicle . airplane . storage tank . windmill .",
+      "n_det": 5,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.5349,
+        0.3741,
+        0.3331,
+        0.2835,
+        0.2547
+      ],
+      "latency_s": 0.225
+    },
+    {
+      "id": "detval_015",
+      "type": "multi_class",
+      "image": "P1508_0031.png",
+      "prompt": "vehicle . ship . airplane . storage tank . windmill .",
+      "n_det": 1,
+      "labels": [
+        "vehicle"
+      ],
+      "scores": [
+        0.4553
+      ],
+      "latency_s": 0.238
+    },
+    {
+      "id": "detval_016",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship .",
+      "n_det": 2,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.5922,
+        0.3469
+      ],
+      "latency_s": 0.228
+    },
+    {
+      "id": "detval_017",
+      "type": "multi_class",
+      "image": "P1390_0020.png",
+      "prompt": "airplane . vehicle .",
+      "n_det": 6,
+      "labels": [
+        "airplane"
+      ],
+      "scores": [
+        0.3975,
+        0.3722,
+        0.3492,
+        0.338,
+        0.2985,
+        0.2787
+      ],
+      "latency_s": 0.249
+    },
+    {
+      "id": "detval_018",
+      "type": "multi_class",
+      "image": "P1809_0017.png",
+      "prompt": "storage tank . vehicle . windmill .",
+      "n_det": 5,
+      "labels": [
+        "storage tank"
+      ],
+      "scores": [
+        0.389,
+        0.3836,
+        0.3477,
+        0.2751,
+        0.2624
+      ],
+      "latency_s": 0.232
+    },
+    {
+      "id": "detval_019",
+      "type": "single_class",
+      "image": "P0864_0023.png",
+      "prompt": "unknown_class_xyz .",
+      "n_det": 0,
+      "labels": [],
+      "scores": [],
+      "latency_s": 0.218
+    },
+    {
+      "id": "detval_020",
+      "type": "multi_class",
+      "image": "P0864_0023.png",
+      "prompt": "ship . ship . ship .",
+      "n_det": 1,
+      "labels": [
+        "ship"
+      ],
+      "scores": [
+        0.2798
+      ],
+      "latency_s": 0.241
+    }
+  ],
+  "determinism_3x": true,
+  "summary": {
+    "config": {
+      "pred_score_thr": 0.25,
+      "nms_iou": 0.5
+    },
+    "cls_100": {
+      "images": 100,
+      "dets_per_image_mean": 0.9,
+      "dets_per_image_median": 1.0,
+      "dets_per_image_p90": 2,
+      "zero_det_images": 26,
+      "score_mean": 0.6843,
+      "score_median": 0.7107,
+      "score_p10": 0.3238,
+      "single_ref_hit_rate": 0.66,
+      "single_ref_n": 100,
+      "per_class_counts": {
+        "vehicle": 11,
+        "tennis court": 7,
+        "ship": 6,
+        "airport": 5,
+        "baseball diamond": 5,
+        "basketball court": 5,
+        "soccer ball field": 5,
+        "airplane": 4,
+        "bridge": 4,
+        "chimney": 4,
+        "expressway toll station": 4,
+        "ground track field": 4,
+        "overpass": 4,
+        "roundabout": 4,
+        "storage tank": 4,
+        "windmill": 4,
+        "expressway service area": 3,
+        "stadium": 3,
+        "trainstation": 3,
+        "dam": 1
+      },
+      "nms_suppression_ratio": 0.1262
+    },
+    "threshold_sensitivity": {
+      "0.25": {
+        "mean_dets": 0.9
+      },
+      "0.35": {
+        "mean_dets": 0.77,
+        "median_dets": 1.0,
+        "zero_det_images": 34
+      },
+      "0.5": {
+        "mean_dets": 0.65,
+        "median_dets": 1.0,
+        "zero_det_images": 41
+      }
+    },
+    "validation_20": {
+      "negatives": 0,
+      "negative_fp_rate": 0.0,
+      "negative_total_boxes": 0,
+      "multi_class_requests": 8,
+      "multi_class_mean_dets": 3.75,
+      "single_class_mean_dets": 1.5,
+      "duplicate_prompt_pairs_consistent": "2 pairs"
+    },
+    "determinism_3x": true,
+    "latency_mean_s": 0.281,
+    "vram_peak_gb": 1.5
+  }
+}

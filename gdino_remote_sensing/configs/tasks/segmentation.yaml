@@ -1,0 +1,39 @@
+# Segmentation task configuration
+# GDINO grounding → SAM3 mask generation
+
+task:
+  type: segmentation
+  subtask: referring_expression
+
+# Grounding DINO settings
+grounding:
+  config: configs/grounding_dino_swin-t_finetune_8xb4_20e_vrs.py
+  weights: weights/best_coco_bbox_mAP_epoch_13.pth
+  pred_score_thr: 0.35
+  top_k: 100
+  device: cuda:0
+
+# SAM3 settings
+sam3:
+  python: <CONDA>/envs/sam3/bin/python
+  source: <BASELINE>/sam3
+  weights: <BASELINE>/sam3/checkpoints/sam3.pt
+  mode: subprocess          # subprocess | direct
+
+# Pipeline stages (ordered)
+stages:
+  - name: grounding
+    type: gdino
+  - name: mask_generation
+    type: sam3
+  - name: postprocess
+    type: mask_filter
+    params:
+      min_area_pixels: 100
+      iou_threshold: 0.5
+
+# Output
+output:
+  save_visualizations: true
+  save_masks: true
+  mask_format: png          # png | npy | both

@@ -1,0 +1,1308 @@
+{
+  "summary": {
+    "num_samples": 30,
+    "status_counts": {
+      "OK": 30
+    },
+    "mask_bbox_vs_gt": {
+      "mean_iou": 0.3682,
+      "median_iou": 0.3103,
+      "recall@0.50": 0.4333,
+      "recall@0.75": 0.2
+    },
+    "grounding_iou_vs_gt": {
+      "mean_iou": 0.3598
+    },
+    "mean_total_latency_s": 8.474,
+    "vram_probes_mib": {
+      "1": {
+        "gpu_total_mib": 7672,
+        "gdino_torch_allocated_gb": 0.7,
+        "gdino_torch_reserved_gb": 1.69
+      },
+      "5": {
+        "gpu_total_mib": 7719,
+        "gdino_torch_allocated_gb": 0.7,
+        "gdino_torch_reserved_gb": 1.69
+      },
+      "10": {
+        "gpu_total_mib": 7552,
+        "gdino_torch_allocated_gb": 0.7,
+        "gdino_torch_reserved_gb": 1.69
+      },
+      "20": {
+        "gpu_total_mib": 7552,
+        "gdino_torch_allocated_gb": 0.7,
+        "gdino_torch_reserved_gb": 1.69
+      },
+      "30": {
+        "gpu_total_mib": 7626,
+        "gdino_torch_allocated_gb": 0.7,
+        "gdino_torch_reserved_gb": 1.69
+      }
+    },
+    "gdino_peak_torch_gb": 1.5
+  },
+  "samples": [
+    {
+      "idx": 1,
+      "image_id": "P0003_0002.png",
+      "question": "The large yellow vehicle situated closest to the green area.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        438.07,
+        414.2,
+        472.11,
+        460.63
+      ],
+      "gdino_selected_score": 0.1043,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        131.0,
+        205.0,
+        171.0,
+        309.0
+      ],
+      "t_gdino_s": 5.069,
+      "t_sam3_s": 62.62,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        438.1,
+        414.19,
+        472.39,
+        460.29
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/01_P0003_0002.png.mask.png",
+      "mask_area_px": 982,
+      "mask_bbox": [
+        439.0,
+        415.0,
+        471.0,
+        461.0
+      ],
+      "mask_vs_gdino_iou": 0.9169,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 2,
+      "image_id": "P0003_0002.png",
+      "question": "The large vehicle located at the bottom-left corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        62.66,
+        493.39,
+        125.51,
+        511.96
+      ],
+      "gdino_selected_score": 0.1179,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.5871,
+      "gt_box": [
+        61.0,
+        494.0,
+        126.0,
+        523.0
+      ],
+      "t_gdino_s": 4.306,
+      "t_sam3_s": 1.216,
+      "status": "OK",
+      "sam3_mask_score": 0.875,
+      "sam3_bbox_xyxy": [
+        62.48,
+        495.89,
+        124.34,
+        506.41
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/02_P0003_0002.png.mask.png",
+      "mask_area_px": 468,
+      "mask_bbox": [
+        63.0,
+        495.0,
+        125.0,
+        505.0
+      ],
+      "mask_vs_gdino_iou": 0.5312,
+      "mask_vs_gt_iou": 0.3289,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 3,
+      "image_id": "P0003_0002.png",
+      "question": "The small dark-colored vehicle located at the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        442.02,
+        148.12,
+        477.02,
+        189.29
+      ],
+      "gdino_selected_score": 0.543,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.6316,
+      "gt_box": [
+        446.0,
+        152.0,
+        472.0,
+        187.0
+      ],
+      "t_gdino_s": 1.089,
+      "t_sam3_s": 7.297,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        441.64,
+        147.08,
+        477.07,
+        189.64
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/03_P0003_0002.png.mask.png",
+      "mask_area_px": 936,
+      "mask_bbox": [
+        442.0,
+        147.0,
+        476.0,
+        189.0
+      ],
+      "mask_vs_gdino_iou": 0.9387,
+      "mask_vs_gt_iou": 0.6373,
+      "mask_inside_gdino_ratio": 0.9915
+    },
+    {
+      "idx": 4,
+      "image_id": "P0003_0002.png",
+      "question": "The small dark-colored vehicle positioned at the bottom-right corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        437.88,
+        414.48,
+        471.49,
+        460.19
+      ],
+      "gdino_selected_score": 0.812,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.6099,
+      "gt_box": [
+        441.0,
+        421.0,
+        466.0,
+        463.0
+      ],
+      "t_gdino_s": 0.507,
+      "t_sam3_s": 7.554,
+      "status": "OK",
+      "sam3_mask_score": 0.957,
+      "sam3_bbox_xyxy": [
+        437.88,
+        414.41,
+        471.74,
+        459.8
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/04_P0003_0002.png.mask.png",
+      "mask_area_px": 943,
+      "mask_bbox": [
+        439.0,
+        415.0,
+        471.0,
+        460.0
+      ],
+      "mask_vs_gdino_iou": 0.9372,
+      "mask_vs_gt_iou": 0.6436,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 5,
+      "image_id": "P0003_0004.png",
+      "question": "The large vehicle is situated towards the middle-left side of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        314.94,
+        413.9,
+        349.01,
+        460.67
+      ],
+      "gdino_selected_score": 0.0912,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        8.0,
+        205.0,
+        48.0,
+        309.0
+      ],
+      "t_gdino_s": 0.538,
+      "t_sam3_s": 10.052,
+      "status": "OK",
+      "sam3_mask_score": 0.9531,
+      "sam3_bbox_xyxy": [
+        315.43,
+        413.66,
+        349.06,
+        460.35
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/05_P0003_0004.png.mask.png",
+      "mask_area_px": 935,
+      "mask_bbox": [
+        316.0,
+        416.0,
+        348.0,
+        460.0
+      ],
+      "mask_vs_gdino_iou": 0.8838,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 6,
+      "image_id": "P0003_0004.png",
+      "question": "One small vehicle is positioned at the top of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        318.14,
+        147.49,
+        354.4,
+        189.88
+      ],
+      "gdino_selected_score": 0.3292,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.5921,
+      "gt_box": [
+        323.0,
+        152.0,
+        349.0,
+        187.0
+      ],
+      "t_gdino_s": 0.558,
+      "t_sam3_s": 8.428,
+      "status": "OK",
+      "sam3_mask_score": 0.9453,
+      "sam3_bbox_xyxy": [
+        317.42,
+        146.75,
+        353.53,
+        190.39
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/06_P0003_0004.png.mask.png",
+      "mask_area_px": 946,
+      "mask_bbox": [
+        319.0,
+        148.0,
+        353.0,
+        189.0
+      ],
+      "mask_vs_gdino_iou": 0.907,
+      "mask_vs_gt_iou": 0.6528,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 7,
+      "image_id": "P0003_0004.png",
+      "question": "Another small vehicle is at the very bottom of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        314.45,
+        414.12,
+        348.62,
+        460.72
+      ],
+      "gdino_selected_score": 0.7172,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.6021,
+      "gt_box": [
+        318.0,
+        421.0,
+        343.0,
+        463.0
+      ],
+      "t_gdino_s": 0.493,
+      "t_sam3_s": 7.761,
+      "status": "OK",
+      "sam3_mask_score": 0.9531,
+      "sam3_bbox_xyxy": [
+        314.89,
+        413.85,
+        348.6,
+        460.48
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/07_P0003_0004.png.mask.png",
+      "mask_area_px": 941,
+      "mask_bbox": [
+        316.0,
+        416.0,
+        348.0,
+        460.0
+      ],
+      "mask_vs_gdino_iou": 0.8844,
+      "mask_vs_gt_iou": 0.6575,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 8,
+      "image_id": "P0007_0001.png",
+      "question": "The small vehicle located towards the top of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        131.86,
+        29.6,
+        179.86,
+        48.94
+      ],
+      "gdino_selected_score": 0.633,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7311,
+      "gt_box": [
+        130.0,
+        30.0,
+        181.0,
+        54.0
+      ],
+      "t_gdino_s": 0.502,
+      "t_sam3_s": 7.469,
+      "status": "OK",
+      "sam3_mask_score": 0.9688,
+      "sam3_bbox_xyxy": [
+        131.66,
+        29.93,
+        180.0,
+        49.14
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/08_P0007_0001.png.mask.png",
+      "mask_area_px": 811,
+      "mask_bbox": [
+        132.0,
+        30.0,
+        180.0,
+        49.0
+      ],
+      "mask_vs_gdino_iou": 0.9706,
+      "mask_vs_gt_iou": 0.7451,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 9,
+      "image_id": "P0007_0004.png",
+      "question": "The large vehicle is at the left edge of the road.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        160.56,
+        153.82,
+        334.34,
+        182.74
+      ],
+      "gdino_selected_score": 0.1147,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        30.0,
+        127.0,
+        66.0,
+        292.0
+      ],
+      "t_gdino_s": 0.469,
+      "t_sam3_s": 7.439,
+      "status": "OK",
+      "sam3_mask_score": 0.9609,
+      "sam3_bbox_xyxy": [
+        160.47,
+        153.79,
+        333.45,
+        182.59
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/09_P0007_0004.png.mask.png",
+      "mask_area_px": 4038,
+      "mask_bbox": [
+        161.0,
+        155.0,
+        334.0,
+        184.0
+      ],
+      "mask_vs_gdino_iou": 0.9152,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 0.999
+    },
+    {
+      "idx": 10,
+      "image_id": "P0007_0005.png",
+      "question": "The large vehicle located on the right side.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        432.61,
+        136.35,
+        476.26,
+        161.03
+      ],
+      "gdino_selected_score": 0.2274,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        400.0,
+        307.0,
+        434.0,
+        483.0
+      ],
+      "t_gdino_s": 0.467,
+      "t_sam3_s": 7.694,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        432.06,
+        136.32,
+        476.35,
+        161.39
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/10_P0007_0005.png.mask.png",
+      "mask_area_px": 704,
+      "mask_bbox": [
+        434.0,
+        137.0,
+        476.0,
+        161.0
+      ],
+      "mask_vs_gdino_iou": 0.9357,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 11,
+      "image_id": "P0007_0005.png",
+      "question": "The large vehicle located on the bottom-right corner.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        456.31,
+        303.19,
+        489.32,
+        481.23
+      ],
+      "gdino_selected_score": 0.1767,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7451,
+      "gt_box": [
+        462.0,
+        310.0,
+        488.0,
+        485.0
+      ],
+      "t_gdino_s": 0.488,
+      "t_sam3_s": 7.876,
+      "status": "OK",
+      "sam3_mask_score": 0.9648,
+      "sam3_bbox_xyxy": [
+        456.13,
+        305.56,
+        489.05,
+        481.5
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/11_P0007_0005.png.mask.png",
+      "mask_area_px": 4622,
+      "mask_bbox": [
+        458.0,
+        307.0,
+        488.0,
+        483.0
+      ],
+      "mask_vs_gdino_iou": 0.8814,
+      "mask_vs_gt_iou": 0.8436,
+      "mask_inside_gdino_ratio": 0.9983
+    },
+    {
+      "idx": 12,
+      "image_id": "P0007_0005.png",
+      "question": "The middle-left bottom side large vehicle in the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        432.56,
+        136.05,
+        476.33,
+        161.24
+      ],
+      "gdino_selected_score": 0.0948,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        353.0,
+        337.0,
+        378.0,
+        478.0
+      ],
+      "t_gdino_s": 0.476,
+      "t_sam3_s": 7.558,
+      "status": "OK",
+      "sam3_mask_score": 0.9453,
+      "sam3_bbox_xyxy": [
+        431.96,
+        135.97,
+        476.47,
+        161.65
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/12_P0007_0005.png.mask.png",
+      "mask_area_px": 726,
+      "mask_bbox": [
+        434.0,
+        137.0,
+        476.0,
+        161.0
+      ],
+      "mask_vs_gdino_iou": 0.9143,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 13,
+      "image_id": "P0007_0005.png",
+      "question": "The small vehicle located near the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        432.56,
+        136.29,
+        476.19,
+        161.2
+      ],
+      "gdino_selected_score": 0.9323,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7383,
+      "gt_box": [
+        430.0,
+        138.0,
+        478.0,
+        165.0
+      ],
+      "t_gdino_s": 0.527,
+      "t_sam3_s": 7.583,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        431.94,
+        136.16,
+        476.33,
+        161.58
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/13_P0007_0005.png.mask.png",
+      "mask_area_px": 710,
+      "mask_bbox": [
+        434.0,
+        137.0,
+        476.0,
+        161.0
+      ],
+      "mask_vs_gdino_iou": 0.9274,
+      "mask_vs_gt_iou": 0.722,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 14,
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle is located at the right edge extending beyond the image frame.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        111.65,
+        242.48,
+        216.19,
+        511.69
+      ],
+      "gdino_selected_score": 0.032,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        495.0,
+        117.0,
+        524.0,
+        273.0
+      ],
+      "t_gdino_s": 0.515,
+      "t_sam3_s": 7.518,
+      "status": "OK",
+      "sam3_mask_score": 0.9766,
+      "sam3_bbox_xyxy": [
+        113.48,
+        246.71,
+        216.45,
+        512.15
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/14_P0007_0006.png.mask.png",
+      "mask_area_px": 23155,
+      "mask_bbox": [
+        114.0,
+        248.0,
+        214.0,
+        512.0
+      ],
+      "mask_vs_gdino_iou": 0.9359,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 15,
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle at the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        415.23,
+        0.01,
+        452.21,
+        172.44
+      ],
+      "gdino_selected_score": 0.0489,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7748,
+      "gt_box": [
+        419.0,
+        5.0,
+        449.0,
+        176.0
+      ],
+      "t_gdino_s": 0.459,
+      "t_sam3_s": 7.53,
+      "status": "OK",
+      "sam3_mask_score": 0.9727,
+      "sam3_bbox_xyxy": [
+        415.72,
+        0.93,
+        451.88,
+        172.76
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/15_P0007_0006.png.mask.png",
+      "mask_area_px": 4786,
+      "mask_bbox": [
+        417.0,
+        1.0,
+        451.0,
+        174.0
+      ],
+      "mask_vs_gdino_iou": 0.9066,
+      "mask_vs_gt_iou": 0.8532,
+      "mask_inside_gdino_ratio": 0.9994
+    },
+    {
+      "idx": 16,
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle positioned at the bottom part of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        231.66,
+        264.09,
+        394.67,
+        296.62
+      ],
+      "gdino_selected_score": 0.053,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        237.0,
+        353.0,
+        388.0,
+        385.0
+      ],
+      "t_gdino_s": 0.453,
+      "t_sam3_s": 7.138,
+      "status": "OK",
+      "sam3_mask_score": 0.957,
+      "sam3_bbox_xyxy": [
+        231.19,
+        263.8,
+        393.79,
+        296.93
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/16_P0007_0006.png.mask.png",
+      "mask_area_px": 3709,
+      "mask_bbox": [
+        233.0,
+        263.0,
+        394.0,
+        297.0
+      ],
+      "mask_vs_gdino_iou": 0.9453,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 0.9987
+    },
+    {
+      "idx": 17,
+      "image_id": "P0007_0006.png",
+      "question": "The small vehicle is towards the middle-left side of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        57.72,
+        202.03,
+        95.68,
+        220.17
+      ],
+      "gdino_selected_score": 0.2247,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7257,
+      "gt_box": [
+        57.0,
+        203.0,
+        98.0,
+        224.0
+      ],
+      "t_gdino_s": 0.447,
+      "t_sam3_s": 7.79,
+      "status": "OK",
+      "sam3_mask_score": 0.9688,
+      "sam3_bbox_xyxy": [
+        57.48,
+        201.88,
+        95.09,
+        220.27
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/17_P0007_0006.png.mask.png",
+      "mask_area_px": 601,
+      "mask_bbox": [
+        58.0,
+        202.0,
+        95.0,
+        220.0
+      ],
+      "mask_vs_gdino_iou": 0.9644,
+      "mask_vs_gt_iou": 0.7004,
+      "mask_inside_gdino_ratio": 0.9933
+    },
+    {
+      "idx": 18,
+      "image_id": "P0007_0009.png",
+      "question": "The large vehicle located at the far right top of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        444.08,
+        0.0,
+        512.0,
+        28.82
+      ],
+      "gdino_selected_score": 0.2165,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        150.0,
+        3.0,
+        328.0,
+        36.0
+      ],
+      "t_gdino_s": 0.473,
+      "t_sam3_s": 7.588,
+      "status": "OK",
+      "sam3_mask_score": 0.9258,
+      "sam3_bbox_xyxy": [
+        444.58,
+        0.4,
+        505.2,
+        29.32
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/18_P0007_0009.png.mask.png",
+      "mask_area_px": 1469,
+      "mask_bbox": [
+        445.0,
+        0.0,
+        508.0,
+        28.0
+      ],
+      "mask_vs_gdino_iou": 0.9013,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 19,
+      "image_id": "P0007_0009.png",
+      "question": "The large vehicle located second from the right in the top row.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        444.13,
+        0.0,
+        512.0,
+        28.76
+      ],
+      "gdino_selected_score": 0.2564,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        148.0,
+        61.0,
+        324.0,
+        89.0
+      ],
+      "t_gdino_s": 0.468,
+      "t_sam3_s": 7.793,
+      "status": "OK",
+      "sam3_mask_score": 0.9258,
+      "sam3_bbox_xyxy": [
+        444.61,
+        0.42,
+        505.12,
+        29.26
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/19_P0007_0009.png.mask.png",
+      "mask_area_px": 1464,
+      "mask_bbox": [
+        445.0,
+        0.0,
+        508.0,
+        28.0
+      ],
+      "mask_vs_gdino_iou": 0.9037,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 20,
+      "image_id": "P0019_0000.png",
+      "question": "The vehicle is parked on a driveway, located near the bottom-middle of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        246.86,
+        344.13,
+        281.84,
+        393.43
+      ],
+      "gdino_selected_score": 0.6826,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.8487,
+      "gt_box": [
+        246.0,
+        347.0,
+        283.0,
+        396.0
+      ],
+      "t_gdino_s": 0.507,
+      "t_sam3_s": 7.984,
+      "status": "OK",
+      "sam3_mask_score": 0.9531,
+      "sam3_bbox_xyxy": [
+        246.35,
+        344.29,
+        281.51,
+        392.86
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/20_P0019_0000.png.mask.png",
+      "mask_area_px": 1196,
+      "mask_bbox": [
+        246.0,
+        344.0,
+        280.0,
+        393.0
+      ],
+      "mask_vs_gdino_iou": 0.9147,
+      "mask_vs_gt_iou": 0.8167,
+      "mask_inside_gdino_ratio": 0.9875
+    },
+    {
+      "idx": 21,
+      "image_id": "P0019_0001.png",
+      "question": "The large vehicle is parked on a driveway to the left of the house.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        96.58,
+        213.17,
+        126.22,
+        275.35
+      ],
+      "gdino_selected_score": 0.4817,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7797,
+      "gt_box": [
+        98.0,
+        218.0,
+        124.0,
+        278.0
+      ],
+      "t_gdino_s": 0.47,
+      "t_sam3_s": 6.891,
+      "status": "OK",
+      "sam3_mask_score": 0.9648,
+      "sam3_bbox_xyxy": [
+        96.42,
+        213.53,
+        126.2,
+        275.93
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/21_P0019_0001.png.mask.png",
+      "mask_area_px": 1336,
+      "mask_bbox": [
+        98.0,
+        214.0,
+        125.0,
+        276.0
+      ],
+      "mask_vs_gdino_iou": 0.8901,
+      "mask_vs_gt_iou": 0.8737,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 22,
+      "image_id": "P0019_0002.png",
+      "question": "The harbor located near the top right corner of the image extending into the water.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        265.4,
+        1.99,
+        496.84,
+        285.18
+      ],
+      "gdino_selected_score": 0.1177,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.272,
+      "gt_box": [
+        340.0,
+        -8.0,
+        496.0,
+        119.0
+      ],
+      "t_gdino_s": 0.476,
+      "t_sam3_s": 1.633,
+      "status": "OK",
+      "sam3_mask_score": 0.918,
+      "sam3_bbox_xyxy": [
+        272.43,
+        0.61,
+        493.35,
+        285.26
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/22_P0019_0002.png.mask.png",
+      "mask_area_px": 10398,
+      "mask_bbox": [
+        278.0,
+        0.0,
+        494.0,
+        284.0
+      ],
+      "mask_vs_gdino_iou": 0.9233,
+      "mask_vs_gt_iou": 0.2917,
+      "mask_inside_gdino_ratio": 0.9936
+    },
+    {
+      "idx": 23,
+      "image_id": "P0019_0002.png",
+      "question": "The harbor at the bottom edge of the image, projecting from the shore into the water.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        181.66,
+        434.62,
+        368.36,
+        502.62
+      ],
+      "gdino_selected_score": 0.0471,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.7168,
+      "gt_box": [
+        164.0,
+        445.0,
+        358.0,
+        505.0
+      ],
+      "t_gdino_s": 0.887,
+      "t_sam3_s": 2.128,
+      "status": "OK",
+      "sam3_mask_score": 0.9531,
+      "sam3_bbox_xyxy": [
+        174.37,
+        435.79,
+        366.51,
+        503.09
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/23_P0019_0002.png.mask.png",
+      "mask_area_px": 6146,
+      "mask_bbox": [
+        176.0,
+        438.0,
+        365.0,
+        503.0
+      ],
+      "mask_vs_gdino_iou": 0.9021,
+      "mask_vs_gt_iou": 0.7896,
+      "mask_inside_gdino_ratio": 0.9906
+    },
+    {
+      "idx": 24,
+      "image_id": "P0019_0003.png",
+      "question": "The small ship is positioned out of the water surface towards the top-middle area of the image.",
+      "obj_cls": "ship",
+      "gdino_selected_box": [
+        118.4,
+        350.71,
+        151.98,
+        372.17
+      ],
+      "gdino_selected_score": 0.2225,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        181.0,
+        104.0,
+        211.0,
+        143.0
+      ],
+      "t_gdino_s": 0.485,
+      "t_sam3_s": 2.246,
+      "status": "OK",
+      "sam3_mask_score": 0.9258,
+      "sam3_bbox_xyxy": [
+        118.42,
+        350.79,
+        151.32,
+        372.04
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/24_P0019_0003.png.mask.png",
+      "mask_area_px": 354,
+      "mask_bbox": [
+        120.0,
+        351.0,
+        150.0,
+        373.0
+      ],
+      "mask_vs_gdino_iou": 0.8517,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 25,
+      "image_id": "P0019_0003.png",
+      "question": "The top-most harbor is located along the coastline, stretching from the center towards the right edge of the image.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        142.66,
+        77.55,
+        361.13,
+        171.99
+      ],
+      "gdino_selected_score": 0.0743,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.3239,
+      "gt_box": [
+        194.0,
+        128.0,
+        358.0,
+        182.0
+      ],
+      "t_gdino_s": 0.513,
+      "t_sam3_s": 2.19,
+      "status": "OK",
+      "sam3_mask_score": 0.9688,
+      "sam3_bbox_xyxy": [
+        143.76,
+        78.48,
+        357.03,
+        172.12
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/25_P0019_0003.png.mask.png",
+      "mask_area_px": 8011,
+      "mask_bbox": [
+        144.0,
+        82.0,
+        357.0,
+        172.0
+      ],
+      "mask_vs_gdino_iou": 0.929,
+      "mask_vs_gt_iou": 0.3439,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 26,
+      "image_id": "P0019_0003.png",
+      "question": "The bottom-most harbor is situated at the lower part of the coastline.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        253.71,
+        279.41,
+        393.58,
+        469.25
+      ],
+      "gdino_selected_score": 0.0717,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.2426,
+      "gt_box": [
+        270.0,
+        410.0,
+        391.0,
+        494.0
+      ],
+      "t_gdino_s": 0.449,
+      "t_sam3_s": 2.28,
+      "status": "OK",
+      "sam3_mask_score": 0.957,
+      "sam3_bbox_xyxy": [
+        240.64,
+        284.56,
+        395.69,
+        472.18
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/26_P0019_0003.png.mask.png",
+      "mask_area_px": 16233,
+      "mask_bbox": [
+        261.0,
+        286.0,
+        395.0,
+        472.0
+      ],
+      "mask_vs_gdino_iou": 0.8938,
+      "mask_vs_gt_iou": 0.2719,
+      "mask_inside_gdino_ratio": 0.9988
+    },
+    {
+      "idx": 27,
+      "image_id": "P0019_0004.png",
+      "question": "The harbor partially enclosed by land and situated at the top-right corner of the image is surrounded by lush vegetation.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        347.75,
+        178.4,
+        512.0,
+        439.68
+      ],
+      "gdino_selected_score": 0.0844,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        374.0,
+        1.0,
+        458.0,
+        72.0
+      ],
+      "t_gdino_s": 0.518,
+      "t_sam3_s": 2.211,
+      "status": "OK",
+      "sam3_mask_score": 0.9258,
+      "sam3_bbox_xyxy": [
+        354.61,
+        183.64,
+        511.2,
+        444.51
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/27_P0019_0004.png.mask.png",
+      "mask_area_px": 19677,
+      "mask_bbox": [
+        361.0,
+        184.0,
+        512.0,
+        425.0
+      ],
+      "mask_vs_gdino_iou": 0.848,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 28,
+      "image_id": "P0019_0004.png",
+      "question": "The larger harbor extending to the edge of the image is situated on the right side towards the bottom of the frame.",
+      "obj_cls": "harbor",
+      "gdino_selected_box": [
+        415.5,
+        257.62,
+        512.0,
+        435.41
+      ],
+      "gdino_selected_score": 0.1417,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        459.0,
+        65.0,
+        527.0,
+        175.0
+      ],
+      "t_gdino_s": 0.494,
+      "t_sam3_s": 2.211,
+      "status": "OK",
+      "sam3_mask_score": 0.9102,
+      "sam3_bbox_xyxy": [
+        417.9,
+        263.8,
+        511.71,
+        431.12
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/28_P0019_0004.png.mask.png",
+      "mask_area_px": 10947,
+      "mask_bbox": [
+        427.0,
+        262.0,
+        512.0,
+        427.0
+      ],
+      "mask_vs_gdino_iou": 0.8175,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 29,
+      "image_id": "P0019_0005.png",
+      "question": "The vehicle is located near the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        340.39,
+        102.53,
+        396.72,
+        139.42
+      ],
+      "gdino_selected_score": 0.7845,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.8714,
+      "gt_box": [
+        341.0,
+        106.0,
+        396.0,
+        140.0
+      ],
+      "t_gdino_s": 0.572,
+      "t_sam3_s": 2.171,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        340.13,
+        102.65,
+        396.25,
+        139.11
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/29_P0019_0005.png.mask.png",
+      "mask_area_px": 1185,
+      "mask_bbox": [
+        342.0,
+        103.0,
+        394.0,
+        140.0
+      ],
+      "mask_vs_gdino_iou": 0.8985,
+      "mask_vs_gt_iou": 0.8727,
+      "mask_inside_gdino_ratio": 1.0
+    },
+    {
+      "idx": 30,
+      "image_id": "P0019_0005.png",
+      "question": "The vehicle positioned nearest to the top edge of the image.",
+      "obj_cls": "vehicle",
+      "gdino_selected_box": [
+        340.37,
+        102.76,
+        396.49,
+        139.1
+      ],
+      "gdino_selected_score": 0.6763,
+      "gdino_status": "success",
+      "gdino_iou_vs_gt": 0.0,
+      "gt_box": [
+        362.0,
+        62.0,
+        419.0,
+        99.0
+      ],
+      "t_gdino_s": 0.486,
+      "t_sam3_s": 2.212,
+      "status": "OK",
+      "sam3_mask_score": 0.9492,
+      "sam3_bbox_xyxy": [
+        340.12,
+        102.87,
+        395.99,
+        138.82
+      ],
+      "sam3_mask_path": "/home/asus/cascade_masks/30_P0019_0005.png.mask.png",
+      "mask_area_px": 1164,
+      "mask_bbox": [
+        342.0,
+        103.0,
+        394.0,
+        139.0
+      ],
+      "mask_vs_gdino_iou": 0.918,
+      "mask_vs_gt_iou": 0.0,
+      "mask_inside_gdino_ratio": 1.0
+    }
+  ]
+}

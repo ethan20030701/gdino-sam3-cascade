@@ -1,0 +1,26 @@
+category,TP,FP,FN,Precision,Recall,F1,gt_instances,pred_boxes
+airplane,4,0,0,1.0,1.0,1.0,4,4
+airport,1,0,3,1.0,0.25,0.4,4,1
+baseball diamond,4,1,0,0.8,1.0,0.8889,4,5
+basketball court,4,1,0,0.8,1.0,0.8889,4,5
+bridge,4,0,0,1.0,1.0,1.0,4,4
+chimney,4,0,0,1.0,1.0,1.0,4,4
+container crane,0,0,3,0.0,0.0,0.0,3,0
+dam,0,0,4,0.0,0.0,0.0,4,0
+expressway service area,3,0,1,1.0,0.75,0.8571,4,3
+expressway toll station,3,1,1,0.75,0.75,0.75,4,4
+golffield,0,0,4,0.0,0.0,0.0,4,0
+ground track field,2,2,2,0.5,0.5,0.5,4,4
+harbor,0,0,4,0.0,0.0,0.0,4,0
+helicopter,0,0,5,0.0,0.0,0.0,5,0
+overpass,3,1,1,0.75,0.75,0.75,4,4
+roundabout,4,0,0,1.0,1.0,1.0,4,4
+ship,3,2,1,0.6,0.75,0.6667,4,5
+soccer ball field,2,1,2,0.6667,0.5,0.5714,4,3
+stadium,0,0,4,0.0,0.0,0.0,4,0
+storage tank,4,0,0,1.0,1.0,1.0,4,4
+swimming pool,0,0,4,0.0,0.0,0.0,4,0
+tennis court,4,3,0,0.5714,1.0,0.7273,4,7
+trainstation,2,1,2,0.6667,0.5,0.5714,4,3
+vehicle,3,6,1,0.3333,0.75,0.4615,4,9
+windmill,4,0,0,1.0,1.0,1.0,4,4

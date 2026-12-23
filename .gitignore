@@ -1,0 +1,29 @@
+# ===== 大体积二进制 / 缓存（均可从交付 tar 恢复，不入库）=====
+qwen_model/
+sam3/checkpoints/
+sam3/assets/
+huggingface_cache/
+gdino_remote_sensing/weights/
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.tar.gz
+*.tgz
+*.zip
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ===== 本地配置（机器相关，不入库）=====
+gdino_remote_sensing/configs/paths.local.yaml
+
+# ===== OS / 编辑器 =====
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

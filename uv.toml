@@ -1,0 +1,20 @@
+# uv 全局配置（本仓库环境安装用，详见 envs/README.md）
+#
+# 让 `uv pip install -r envs/*.lock` 在没有额外参数的情况下即可解析：
+# - index-strategy = unsafe-best-match：多 index 时按版本可用性取最佳匹配
+#   （torch 的 +cuNN 本地版本只存在于 pytorch 官方 index，默认 first-index-match
+#   会在 pypi 上先命中普通 torch 导致解析失败）
+index-strategy = "unsafe-best-match"
+
+[[index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[[index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+
+[[index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"

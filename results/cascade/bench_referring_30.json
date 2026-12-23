@@ -1,0 +1,645 @@
+{
+  "metrics": {
+    "num_samples": 30,
+    "mean_top1_iou": 0.3598,
+    "median_top1_iou": 0.298,
+    "recall@0.50": 0.4667,
+    "recall@0.75": 0.1333,
+    "mean_latency_s": 0.262,
+    "p50_latency_s": 0.254,
+    "p95_latency_s": 0.289,
+    "gpu_peak_memory_gb": 1.5
+  },
+  "samples": [
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The large yellow vehicle situated closest to the green area.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        438.06683349609375,
+        414.2021179199219,
+        472.11151123046875,
+        460.6308898925781
+      ],
+      "selected_score": 0.10427287288199509,
+      "status": "success",
+      "gt_box": [
+        131.0,
+        205.0,
+        171.0,
+        309.0
+      ],
+      "iou": 0.0,
+      "latency_s": 5.383
+    },
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The large vehicle located at the bottom-left corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        62.66136169433594,
+        493.39202880859375,
+        125.51164245605469,
+        511.9638671875
+      ],
+      "selected_score": 0.11788459675223459,
+      "status": "success",
+      "gt_box": [
+        61.0,
+        494.0,
+        126.0,
+        523.0
+      ],
+      "iou": 0.5870567516135982,
+      "latency_s": 0.262
+    },
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The small dark-colored vehicle located at the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        442.0191650390625,
+        148.12478637695312,
+        477.0210266113281,
+        189.2855224609375
+      ],
+      "selected_score": 0.5429940661987468,
+      "status": "success",
+      "gt_box": [
+        446.0,
+        152.0,
+        472.0,
+        187.0
+      ],
+      "iou": 0.6316363521353572,
+      "latency_s": 0.278
+    },
+    {
+      "image_id": "P0003_0002.png",
+      "question": "The small dark-colored vehicle positioned at the bottom-right corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        437.87811279296875,
+        414.4774475097656,
+        471.4881896972656,
+        460.193603515625
+      ],
+      "selected_score": 0.8120485492095263,
+      "status": "success",
+      "gt_box": [
+        441.0,
+        421.0,
+        466.0,
+        463.0
+      ],
+      "iou": 0.6098526124324133,
+      "latency_s": 0.277
+    },
+    {
+      "image_id": "P0003_0004.png",
+      "question": "The large vehicle is situated towards the middle-left side of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        314.94305419921875,
+        413.9041748046875,
+        349.00531005859375,
+        460.6727294921875
+      ],
+      "selected_score": 0.09120001776197001,
+      "status": "success",
+      "gt_box": [
+        8.0,
+        205.0,
+        48.0,
+        309.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.278
+    },
+    {
+      "image_id": "P0003_0004.png",
+      "question": "One small vehicle is positioned at the top of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        318.1369934082031,
+        147.48898315429688,
+        354.3962097167969,
+        189.8769989013672
+      ],
+      "selected_score": 0.329187190562539,
+      "status": "success",
+      "gt_box": [
+        323.0,
+        152.0,
+        349.0,
+        187.0
+      ],
+      "iou": 0.5920793195885041,
+      "latency_s": 0.254
+    },
+    {
+      "image_id": "P0003_0004.png",
+      "question": "Another small vehicle is at the very bottom of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        314.4510192871094,
+        414.123046875,
+        348.6181945800781,
+        460.7176513671875
+      ],
+      "selected_score": 0.7171856206653473,
+      "status": "success",
+      "gt_box": [
+        318.0,
+        421.0,
+        343.0,
+        463.0
+      ],
+      "iou": 0.6021238966415586,
+      "latency_s": 0.249
+    },
+    {
+      "image_id": "P0007_0001.png",
+      "question": "The small vehicle located towards the top of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        131.8636932373047,
+        29.598499298095703,
+        179.86228942871094,
+        48.93794250488281
+      ],
+      "selected_score": 0.6330024312752841,
+      "status": "success",
+      "gt_box": [
+        130.0,
+        30.0,
+        181.0,
+        54.0
+      ],
+      "iou": 0.7311312749283484,
+      "latency_s": 0.249
+    },
+    {
+      "image_id": "P0007_0004.png",
+      "question": "The large vehicle is at the left edge of the road.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        160.55715942382812,
+        153.82220458984375,
+        334.3438415527344,
+        182.7398681640625
+      ],
+      "selected_score": 0.11465033953768686,
+      "status": "success",
+      "gt_box": [
+        30.0,
+        127.0,
+        66.0,
+        292.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.251
+    },
+    {
+      "image_id": "P0007_0005.png",
+      "question": "The large vehicle located on the right side.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        432.6080322265625,
+        136.34878540039062,
+        476.2579040527344,
+        161.02792358398438
+      ],
+      "selected_score": 0.227434413735493,
+      "status": "success",
+      "gt_box": [
+        400.0,
+        307.0,
+        434.0,
+        483.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.245
+    },
+    {
+      "image_id": "P0007_0005.png",
+      "question": "The large vehicle located on the bottom-right corner.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        456.3145446777344,
+        303.1905212402344,
+        489.32391357421875,
+        481.2252197265625
+      ],
+      "selected_score": 0.17674386855090174,
+      "status": "success",
+      "gt_box": [
+        462.0,
+        310.0,
+        488.0,
+        485.0
+      ],
+      "iou": 0.7450857755340433,
+      "latency_s": 0.248
+    },
+    {
+      "image_id": "P0007_0005.png",
+      "question": "The middle-left bottom side large vehicle in the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        432.5611572265625,
+        136.05389404296875,
+        476.3270568847656,
+        161.2440185546875
+      ],
+      "selected_score": 0.09482952457470055,
+      "status": "success",
+      "gt_box": [
+        353.0,
+        337.0,
+        378.0,
+        478.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.248
+    },
+    {
+      "image_id": "P0007_0005.png",
+      "question": "The small vehicle located near the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        432.5590515136719,
+        136.28562927246094,
+        476.1893615722656,
+        161.1975860595703
+      ],
+      "selected_score": 0.9322797832842997,
+      "status": "success",
+      "gt_box": [
+        430.0,
+        138.0,
+        478.0,
+        165.0
+      ],
+      "iou": 0.7383418152991025,
+      "latency_s": 0.252
+    },
+    {
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle is located at the right edge extending beyond the image frame.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        111.64544677734375,
+        242.4800262451172,
+        216.18695068359375,
+        511.6943664550781
+      ],
+      "selected_score": 0.03195187507802708,
+      "status": "success",
+      "gt_box": [
+        495.0,
+        117.0,
+        524.0,
+        273.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.247
+    },
+    {
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle at the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        415.2285461425781,
+        0.01152801513671875,
+        452.2077331542969,
+        172.4375
+      ],
+      "selected_score": 0.04888358272537057,
+      "status": "success",
+      "gt_box": [
+        419.0,
+        5.0,
+        449.0,
+        176.0
+      ],
+      "iou": 0.7748092518345822,
+      "latency_s": 0.254
+    },
+    {
+      "image_id": "P0007_0006.png",
+      "question": "The large vehicle positioned at the bottom part of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        231.65882873535156,
+        264.0934143066406,
+        394.66656494140625,
+        296.6159973144531
+      ],
+      "selected_score": 0.05300670809949917,
+      "status": "success",
+      "gt_box": [
+        237.0,
+        353.0,
+        388.0,
+        385.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.253
+    },
+    {
+      "image_id": "P0007_0006.png",
+      "question": "The small vehicle is towards the middle-left side of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        57.7243537902832,
+        202.02655029296875,
+        95.67558288574219,
+        220.17066955566406
+      ],
+      "selected_score": 0.22470655390840422,
+      "status": "success",
+      "gt_box": [
+        57.0,
+        203.0,
+        98.0,
+        224.0
+      ],
+      "iou": 0.7257115087273458,
+      "latency_s": 0.283
+    },
+    {
+      "image_id": "P0007_0009.png",
+      "question": "The large vehicle located at the far right top of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        444.0806884765625,
+        0.0,
+        512.0,
+        28.816957473754883
+      ],
+      "selected_score": 0.21650571971936694,
+      "status": "success",
+      "gt_box": [
+        150.0,
+        3.0,
+        328.0,
+        36.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.263
+    },
+    {
+      "image_id": "P0007_0009.png",
+      "question": "The large vehicle located second from the right in the top row.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        444.1287841796875,
+        0.0,
+        512.0,
+        28.760881423950195
+      ],
+      "selected_score": 0.2564211594401238,
+      "status": "success",
+      "gt_box": [
+        148.0,
+        61.0,
+        324.0,
+        89.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.252
+    },
+    {
+      "image_id": "P0019_0000.png",
+      "question": "The vehicle is parked on a driveway, located near the bottom-middle of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        246.85804748535156,
+        344.1297912597656,
+        281.8356018066406,
+        393.427001953125
+      ],
+      "selected_score": 0.6826179954199245,
+      "status": "success",
+      "gt_box": [
+        246.0,
+        347.0,
+        283.0,
+        396.0
+      ],
+      "iou": 0.8487033676986087,
+      "latency_s": 0.245
+    },
+    {
+      "image_id": "P0019_0001.png",
+      "question": "The large vehicle is parked on a driveway to the left of the house.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        96.57593536376953,
+        213.17311096191406,
+        126.2236557006836,
+        275.3469543457031
+      ],
+      "selected_score": 0.4817175131021961,
+      "status": "success",
+      "gt_box": [
+        98.0,
+        218.0,
+        124.0,
+        278.0
+      ],
+      "iou": 0.779703562415772,
+      "latency_s": 0.256
+    },
+    {
+      "image_id": "P0019_0002.png",
+      "question": "The harbor located near the top right corner of the image extending into the water.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        265.40313720703125,
+        1.9888458251953125,
+        496.840087890625,
+        285.1834716796875
+      ],
+      "selected_score": 0.11773307238410506,
+      "status": "success",
+      "gt_box": [
+        340.0,
+        -8.0,
+        496.0,
+        119.0
+      ],
+      "iou": 0.27203801442333464,
+      "latency_s": 0.251
+    },
+    {
+      "image_id": "P0019_0002.png",
+      "question": "The harbor at the bottom edge of the image, projecting from the shore into the water.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        181.66448974609375,
+        434.62261962890625,
+        368.35968017578125,
+        502.61798095703125
+      ],
+      "selected_score": 0.04705284605813289,
+      "status": "success",
+      "gt_box": [
+        164.0,
+        445.0,
+        358.0,
+        505.0
+      ],
+      "iou": 0.716796475855047,
+      "latency_s": 0.264
+    },
+    {
+      "image_id": "P0019_0003.png",
+      "question": "The small ship is positioned out of the water surface towards the top-middle area of the image.",
+      "obj_cls": "ship",
+      "selected_box": [
+        118.3964614868164,
+        350.71307373046875,
+        151.98390197753906,
+        372.16796875
+      ],
+      "selected_score": 0.2225250879572713,
+      "status": "success",
+      "gt_box": [
+        181.0,
+        104.0,
+        211.0,
+        143.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.276
+    },
+    {
+      "image_id": "P0019_0003.png",
+      "question": "The top-most harbor is located along the coastline, stretching from the center towards the right edge of the image.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        142.658203125,
+        77.55239868164062,
+        361.1282958984375,
+        171.9901885986328
+      ],
+      "selected_score": 0.07427204874464902,
+      "status": "success",
+      "gt_box": [
+        194.0,
+        128.0,
+        358.0,
+        182.0
+      ],
+      "iou": 0.3239010385911466,
+      "latency_s": 0.268
+    },
+    {
+      "image_id": "P0019_0003.png",
+      "question": "The bottom-most harbor is situated at the lower part of the coastline.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        253.71107482910156,
+        279.412109375,
+        393.5821533203125,
+        469.2459716796875
+      ],
+      "selected_score": 0.07168469610908434,
+      "status": "success",
+      "gt_box": [
+        270.0,
+        410.0,
+        391.0,
+        494.0
+      ],
+      "iou": 0.24261820749494276,
+      "latency_s": 0.253
+    },
+    {
+      "image_id": "P0019_0004.png",
+      "question": "The harbor partially enclosed by land and situated at the top-right corner of the image is surrounded by lush vegetation.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        347.74835205078125,
+        178.39683532714844,
+        512.0,
+        439.68096923828125
+      ],
+      "selected_score": 0.084357935257637,
+      "status": "success",
+      "gt_box": [
+        374.0,
+        1.0,
+        458.0,
+        72.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.279
+    },
+    {
+      "image_id": "P0019_0004.png",
+      "question": "The larger harbor extending to the edge of the image is situated on the right side towards the bottom of the frame.",
+      "obj_cls": "harbor",
+      "selected_box": [
+        415.50335693359375,
+        257.62176513671875,
+        512.0,
+        435.408935546875
+      ],
+      "selected_score": 0.14170044371993626,
+      "status": "success",
+      "gt_box": [
+        459.0,
+        65.0,
+        527.0,
+        175.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.289
+    },
+    {
+      "image_id": "P0019_0005.png",
+      "question": "The vehicle is located near the top-right corner of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        340.3885803222656,
+        102.53303527832031,
+        396.71856689453125,
+        139.42474365234375
+      ],
+      "selected_score": 0.7844672860203411,
+      "status": "success",
+      "gt_box": [
+        341.0,
+        106.0,
+        396.0,
+        140.0
+      ],
+      "iou": 0.8713649371528791,
+      "latency_s": 0.297
+    },
+    {
+      "image_id": "P0019_0005.png",
+      "question": "The vehicle positioned nearest to the top edge of the image.",
+      "obj_cls": "vehicle",
+      "selected_box": [
+        340.3740539550781,
+        102.76081085205078,
+        396.4928894042969,
+        139.0965118408203
+      ],
+      "selected_score": 0.6763415289808603,
+      "status": "success",
+      "gt_box": [
+        362.0,
+        62.0,
+        419.0,
+        99.0
+      ],
+      "iou": 0.0,
+      "latency_s": 0.279
+    }
+  ]
+}

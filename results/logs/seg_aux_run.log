@@ -1,0 +1,392 @@
+[seg100] extracted 0 images
+Loads checkpoint by local backend from path: /mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/gdino_remote_sensing/weights/best_coco_bbox_mAP_epoch_13.pth
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of the model checkpoint at bert-base-uncased were not used when initializing BertModel: ['cls.predictions.transform.LayerNorm.bias', 'bert.pooler.dense.weight', 'bert.pooler.dense.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.seq_relationship.weight', 'cls.predictions.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+08/16 19:56:37 - mmengine - WARNING - Failed to search registry with scope "mmdet" in the "function" registry tree. As a workaround, the current "function" registry in "mmengine" is used to build instance. This may cause unexpected failure when running the built modules. Please check whether "mmdet" is a correct scope, or whether the registry is initialized.
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/mmengine/visualization/visualizer.py:196: UserWarning: Failed to add <class 'mmengine.visualization.vis_backend.LocalVisBackend'>, please provide the `save_dir` argument.
+  warnings.warn(f'Failed to add {vis_backend.__class__}, '
+noun_phrases: ['the small vehicle', 'the bottom-left corner', 'the image']
+/home/asus/venvs/rs_foundation_gdino_vrsbench/lib/python3.10/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[1/100] P1508_0031.png OK gdIoU=0.0844
+noun_phrases: ['the small vehicle', 'the top-right corner', 'the image']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[2/100] P8287_0104.png OK gdIoU=0.8476
+noun_phrases: ['a second large vehicle', 'the center', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[3/100] P2450_0007.png OK gdIoU=0.2049
+noun_phrases: ['the small roundabout', 'the bottom-right section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[4/100] P1380_0020.png OK gdIoU=0.3744
+noun_phrases: ['the largest small vehicle', 'the bottom-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[5/100] P1471_0073.png OK gdIoU=0.8855
+noun_phrases: ['the left-most large vehicle', 'the road', 'the bottom-middle part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[6/100] 09677_0000.png OK gdIoU=0.0
+noun_phrases: ['the overpass', 'the center', 'the bottom-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[7/100] 07231_0000.png OK gdIoU=0.7764
+noun_phrases: ['the top-most white car', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[8/100] P0801_0024.png OK gdIoU=0.7293
+noun_phrases: ['the small vehicle', 'the top right section', 'other vehicles']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[9/100] P8287_0124.png OK gdIoU=0.0
+noun_phrases: ['the swimming pool', 'the top-left corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[10/100] P1380_0029.png OK gdIoU=0.2572
+noun_phrases: ['the small vehicle', 'the bottom-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[11/100] P2271_0033.png OK gdIoU=0.3115
+noun_phrases: ['the plane', 'the middle-left part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[12/100] P2230_0003.png OK gdIoU=0.9014
+noun_phrases: ['the small vehicle', 'the bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[13/100] P0964_0019.png OK gdIoU=0.7087
+noun_phrases: ['the vehicle', 'the middle-right area', 'the image', 'a concrete surface']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[14/100] 07251_0000.png OK gdIoU=0.7571
+noun_phrases: ['the vehicle', 'the center', 'the image', 'the bottom', 'the southernmost car', 'the central area']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[15/100] 09740_0000.png OK gdIoU=0.6935
+noun_phrases: ['the small vehicle', 'the bottom right corner', 'a building']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[16/100] 09809_0000.png OK gdIoU=0.7634
+noun_phrases: ['the small soccer-ball field', 'the bottom section', 'the image', 'clear linings', 'goalposts']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[17/100] P2166_0002.png OK gdIoU=0.5307
+noun_phrases: ['the expressway toll station', 'a canopy cover', 'the bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[18/100] 09073_0000.png OK gdIoU=0.006
+noun_phrases: ['the unique small vehicle', 'the bottom-middle part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[19/100] P2625_0011.png OK gdIoU=0.8485
+noun_phrases: ['the small vehicle', 'the top', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[20/100] P6687_0046.png OK gdIoU=0.8807
+noun_phrases: ['the small vehicle', 'the top left', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[21/100] P5070_0103.png OK gdIoU=0.0377
+noun_phrases: ['the vehicle', 'the top-right part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[22/100] 09569_0000.png OK gdIoU=0.0
+noun_phrases: ['the right-most small vehicle', 'the middle-right edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[23/100] P0990_0004.png OK gdIoU=0.0
+noun_phrases: ['the bottom-left corner', 'the image', 'a small vehicle', 'the edge', 'the frame', 'a parking area', 'a driveway']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[24/100] 10851_0000.png OK gdIoU=0.5377
+noun_phrases: ['the small vehicle', 'the left side', 'a driveway']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[25/100] P1023_0000.png OK gdIoU=0.0
+noun_phrases: ['the center', 'the image', 'a small vehicle', 'the bottom-most', 'the visible ground support vehicles']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[26/100] P1854_0086.png OK gdIoU=0.4269
+noun_phrases: ['the small vehicle', 'the lower section', 'the highway', 'the center', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[27/100] P0161_0000.png OK gdIoU=0.3336
+noun_phrases: ['the vehicle', 'the rightmost lane', 'the highway', 'the bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[28/100] 07484_0000.png OK gdIoU=0.6589
+noun_phrases: ['the white small vehicle', 'the center', 'the image', 'the bottom-most', 'the vehicles', 'the road']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[29/100] P8656_0080.png OK gdIoU=0.8249
+noun_phrases: ['the harbor', 'the top right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[30/100] P0970_0007.png OK gdIoU=0.0
+noun_phrases: ['the harbor', 'the center', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[31/100] P0953_0016.png OK gdIoU=0.9036
+noun_phrases: ['the harbor', 'the middle', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[32/100] P1749_0016.png OK gdIoU=0.0
+noun_phrases: ['the bottommost harbor', 'harbors']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[33/100] 06011_0000.png OK gdIoU=0.1327
+noun_phrases: ['the harbor', 'the right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[34/100] P1022_0009.png OK gdIoU=0.0
+noun_phrases: ['the large storage tank', 'the top right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[35/100] P2645_0031.png OK gdIoU=0.8973
+noun_phrases: ['the harbor', 'the end', 'the shorter pier', 'the right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[36/100] P1065_0033.png OK gdIoU=0.0
+noun_phrases: ['the ship', 'the image', 'the pier']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[37/100] 10191_0000.png OK gdIoU=0.7193
+noun_phrases: ['the ship', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[38/100] P2794_0052.png OK gdIoU=0.8207
+noun_phrases: ['the larger ship', 'the right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[39/100] P2678_0019.png OK gdIoU=0.9559
+noun_phrases: ['the right-most ship', 'the bottom-right part', 'the pier']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[40/100] 06035_0000.png OK gdIoU=0.805
+noun_phrases: ['the ship', 'the bottom-right closer', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[41/100] 10727_0000.png OK gdIoU=0.8292
+noun_phrases: ['the small ship', 'the bottom-left corner', 'the left-most', 'the ships']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[42/100] P2285_0017.png OK gdIoU=0.7724
+noun_phrases: ['the ship', 'the top right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[43/100] 07547_0000.png OK gdIoU=0.7857
+noun_phrases: ['the ship', 'blue', 'white coloring', 'the right section', 'the watery expanse']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[44/100] 11588_0000.png OK gdIoU=0.9143
+noun_phrases: ['the ship', 'the right-most edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[45/100] P0949_0007.png OK gdIoU=0.5777
+noun_phrases: ['the ship', 'the top-middle section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[46/100] P1234_0041.png OK gdIoU=0.0
+noun_phrases: ['the aerial view', 'a small baseball field', 'a distinct dirt infield']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[47/100] 08919_0000.png OK gdIoU=0.9228
+noun_phrases: ['the basketball court', 'a rectangular space', 'clear court markings', 'the bottom-left corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[48/100] 06183_0000.png OK gdIoU=0.8865
+noun_phrases: ['the baseball diamond', 'the top', 'the image', 'sides', 'pathways']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[49/100] P2255_0000.png OK gdIoU=0.7836
+noun_phrases: ['the baseball diamond', 'infield dirt', 'green grass']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[50/100] P0457_0000.png OK gdIoU=0.7507
+noun_phrases: ['pool', 'the image', 'the middle-right', 'the frame']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[51/100] P0336_0006.png OK gdIoU=0.0
+noun_phrases: ['the swimming pool', 'the top-right corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[52/100] P1380_0005.png OK gdIoU=0.0
+noun_phrases: ['the roundabout', 'the bottom-middle', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[53/100] P2375_0006.png OK gdIoU=0.8284
+noun_phrases: ['the ground-track field', 'large oval shape', 'the soccer', 'ball field', 'the top-left']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[54/100] P2504_0016.png OK gdIoU=0.8473
+noun_phrases: ['the large green soccer ball field', 'the top-left side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[55/100] P0242_0000.png OK gdIoU=0.606
+noun_phrases: ['the tennis court', 'the top-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[56/100] P0396_0004.png OK gdIoU=0.9697
+noun_phrases: ['the vehicle', 'the top-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[57/100] 11273_0000.png OK gdIoU=0.5772
+noun_phrases: ['the tennis court', 'the bottom-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[58/100] 10512_0000.png OK gdIoU=0.9133
+noun_phrases: ['the right-most tennis court', 'the bottom', 'the image', 'rectangular blue surface']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[59/100] 09564_0000.png OK gdIoU=0.0
+noun_phrases: ['the tennis court', 'a full view']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[60/100] 11514_0000.png OK gdIoU=0.9192
+noun_phrases: ['the tennis court', 'the bottom-most court present', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[61/100] P0402_0000.png OK gdIoU=0.9675
+noun_phrases: ['the small plane', 'the middle-left side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[62/100] P2778_0029.png OK gdIoU=0.69
+noun_phrases: ['the plane', 'the bottom-left edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[63/100] P1397_0086.png OK gdIoU=0.9128
+noun_phrases: ['the service vehicle', 'the bottom-middle', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[64/100] P2802_0029.png OK gdIoU=0.0
+noun_phrases: ['the largest small plane', 'the bottom-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[65/100] P1397_0031.png OK gdIoU=0.8811
+noun_phrases: ['the plane', 'the top left corner']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[66/100] P1088_0005.png OK gdIoU=0.0
+noun_phrases: ['the bottommost plane', 'the bottom-right edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[67/100] P1398_0004.png OK gdIoU=0.8777
+noun_phrases: ['the plane', 'the left side', 'the tarmac']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[68/100] P2778_0024.png OK gdIoU=0.8352
+noun_phrases: ['the left-most plane', 'located towards', 'the upper section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[69/100] P1398_0034.png OK gdIoU=0.8926
+noun_phrases: ['the plane', 'the middle-right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[70/100] P0173_0001.png OK gdIoU=0.8106
+noun_phrases: ['the small helicopter', 'the right edge', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[71/100] P1154_0006.png OK gdIoU=0.7247
+noun_phrases: ['the basketball court', 'the top-left', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[72/100] 10494_0000.png OK gdIoU=0.8945
+noun_phrases: ['the top-most basketball court', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[73/100] P0673_0008.png OK gdIoU=0.209
+noun_phrases: ['the small storage tank', 'the top left', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[74/100] 11512_0000.png OK gdIoU=0.0
+noun_phrases: ['the object', 'the middle-right', 'the image', 'a dark circular opening', 'a conical body', 'a large chimney']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[75/100] 06516_0000.png OK gdIoU=0.9725
+noun_phrases: ['the large storage tank', 'the right side', 'the image']
+/home/asus/mmcv-src/mmcv/cnn/bricks/transformer.py:524: UserWarning: position encoding of key ismissing in MultiheadAttention.
+  warnings.warn(f'position encoding of key is'
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[76/100] 07314_0000.png OK gdIoU=0.912
+noun_phrases: ['the larger circular storage tank', 'the bottom-right section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[77/100] P2645_0046.png OK gdIoU=0.869
+noun_phrases: ['the storage tank', 'the lower-middle portion', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[78/100] P1376_0090.png OK gdIoU=0.0
+noun_phrases: ['the small ground track field', 'the top-middle section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[79/100] 10704_0000.png OK gdIoU=0.0
+noun_phrases: ['the top-most basketball court', 'the top left corner', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[80/100] P1432_0032.png OK gdIoU=0.0
+noun_phrases: ['the bridge', 'the bottom section', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[81/100] P2363_0019.png OK gdIoU=0.909
+noun_phrases: ['the small bridge', 'the middle-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[82/100] P1315_0011.png OK gdIoU=0.0
+noun_phrases: ['the bridge visible', 'the image', 'a curve', 'the waterway', 'the top-left area']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[83/100] P2722_0011.png OK gdIoU=0.7794
+noun_phrases: ['the bridge', 'the top-middle area', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[84/100] P1541_0036.png OK gdIoU=0.4568
+noun_phrases: ['the bridge', 'the lower half', 'the frame']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[85/100] 07669_0000.png OK gdIoU=0.7073
+noun_phrases: ['the airport', 'the image', 'long runway', 'the right-hand side', 'the image']
+/mnt/c/Users/asus/Desktop/gdino_remote_sensing_baseline/mmdetection_gdino_vrsbench/mmdet/models/detectors/grounding_dino.py:601: UserWarning: The unexpected output indicates an issue with named entity recognition. You can try setting custom_entities=True and running again to see if it helps.
+  warnings.warn(
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[86/100] 07148_0000.png OK gdIoU=0.4904
+noun_phrases: ['the windmill', 'the top section', 'the middle-right area', 'the image', 'the agricultural fields']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[87/100] 11417_0000.png OK gdIoU=0.599
+noun_phrases: ['the windmill', 'blades', 'the bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[88/100] 06536_0000.png OK gdIoU=0.4765
+noun_phrases: ['windmill', 'the center', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[89/100] 07442_0000.png OK gdIoU=0.5743
+noun_phrases: ['the bottom-left corner', 'the image', 'the larger overpass']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[90/100] 06782_0000.png OK gdIoU=0.0
+noun_phrases: ['the overpass', 'the bottom-right', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[91/100] 07482_0000.png OK gdIoU=0.568
+noun_phrases: ['a small vehicle', 'the right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[92/100] 08702_0000.png OK gdIoU=0.6458
+noun_phrases: ['the ground track', 'field area', 'the top portion', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[93/100] 06501_0000.png OK gdIoU=0.0
+noun_phrases: ['the train station', 'a significant area', 'the bottom', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[94/100] 10465_0000.png OK gdIoU=0.9151
+noun_phrases: ['the train station', 'the bottom', 'right part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[95/100] 08757_0000.png OK gdIoU=0.96
+noun_phrases: ['the service area', 'the middle-left', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[96/100] 07561_0000.png OK gdIoU=0.0072
+noun_phrases: ['the chimney', 'the middle-right part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[97/100] 07031_0000.png OK gdIoU=0.9613
+noun_phrases: ['the golf field', 'the image', 'open clearings', 'areas', 'pathways', 'navigation', 'gameplay']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[98/100] 08573_0000.png OK gdIoU=0.6724
+noun_phrases: ['the expressway toll station', 'the middle-left part', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[99/100] 09706_0000.png OK gdIoU=0.0
+noun_phrases: ['the dam', 'the image', 'a complex structure', 'several levels', 'stages', 'a large area', 'the center', 'the right side', 'the image']
+Inference ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
+[100/100] 09327_0000.png OK gdIoU=0.7499
+
+===== SEG100 AUX SUMMARY =====
+{
+  "set": "segmentation_validation_100 (equal-interval from val_expand 8099; 100 samples / 23 classes)",
+  "status_counts": {
+    "OK": 100,
+    "NO_GROUNDING": 0,
+    "SAM3_NO_MASK": 0,
+    "SAM3_ERROR": 0
+  },
+  "P1_completion_rate": 1.0,
+  "P2_valid_mask_rate": 1.0,
+  "P3_gdino": {
+    "acc@0.5": 0.62,
+    "acc@0.7": 0.49,
+    "mean_iou": 0.5342
+  },
+  "P4_mask_vs_gt": {
+    "mean_iou": 0.5185,
+    "median_iou": 0.6604
+  },
+  "P5_mask_vs_prompt": {
+    "mean_inside_ratio": 0.9902,
+    "mean_bbox_iou": 0.8842
+  },
+  "P6_mismatch_count": 0,
+  "P7_mask_score": {
+    "mean": 0.9409,
+    "median": 0.9492
+  },
+  "P8_fragmentation": {
+    "mean_largest_cc_ratio": 0.9851,
+    "mean_n_components": 4.51
+  },
+  "P9_latency": {
+    "gdino_mean_s": 1.869,
+    "sam3_mean_s": 3.202
+  },
+  "vram_probes_mib": {
+    "1": {
+      "gpu_mib": 7673,
+      "gdino_alloc_gb": 0.7
+    },
+    "25": {
+      "gpu_mib": 7655,
+      "gdino_alloc_gb": 0.7
+    },
+    "50": {
+      "gpu_mib": 7647,
+      "gdino_alloc_gb": 0.7
+    },
+    "75": {
+      "gpu_mib": 7590,
+      "gdino_alloc_gb": 0.7
+    },
+    "100": {
+      "gpu_mib": 7666,
+      "gdino_alloc_gb": 0.7
+    }
+  },
+  "teammate_ref": {
+    "gdino_acc@0.5": 0.62,
+    "gdino_mean_box_iou": 0.534,
+    "completion_rate": 1.0,
+    "overlap_metric": "N/A (definition differs; see P5)"
+  }
+}
+-> /home/asus/bench_seg_aux_100.json
